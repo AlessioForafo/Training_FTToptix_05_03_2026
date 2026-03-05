@@ -1,0 +1,72 @@
+Name: Retentivity
+Id: g=e5fe0ccb95242bd4a7ac55c4806633c6
+Type: RetentivityCategoryFolder
+Children:
+- Name: SecurityRetentivityStorage
+  Id: g=c284ddabcbf5e2f645c092ee41420888
+  Type: RetentivityStorage
+  Children:
+  - Name: Nodes
+    Id: g=292ac339fc100dad6f910dbd1bb7f4b7
+    Type: BaseObjectType
+    Children:
+    - Name: Node1
+      Id: g=be56a466f333d5d16517ee65ac3d2d22
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Training_FTToptix_05_03_2026/Security"
+      Children:
+      - Name: Kind
+        Id: g=d217e0f42c16e65c11cd360ac7c295c4
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=661a6a3342a510b93d6b6efdb5c9a7b7
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+  - Name: WriteDelay
+    Id: g=a17f803e33b7f6225e5b413c1e38b383
+    Type: BaseDataVariableType
+    DataType: Duration
+    ReferenceType: HasProperty
+  - Name: DeltaObserverEnabled
+    Id: g=d31035bf3ea960bd4c5498d4d4f11d14
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ReferenceType: HasProperty
+    Value: true
+- Name: AlarmsRetentivityStorage
+  Id: g=37ab5d617b41e94390070ebf2059bc34
+  Type: RetentivityStorage
+  Children:
+  - Name: Nodes
+    Id: g=97b70fdee23a2fe58ae379b984ac7a19
+    Type: BaseObjectType
+    Children:
+    - Name: Node1
+      Id: g=4f0ea871eac00fc80056186d05f50664
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Training_FTToptix_05_03_2026/Alarms"
+      Children:
+      - Name: Kind
+        Id: g=922ba33d33253c02cc513302cdf8a9ed
+        Type: PropertyType
+        DataType: NodeId
+      - Name: NodeClass
+        Id: g=41ee7ca17b3a15bb8b7bc4a2235283c4
+        Type: PropertyType
+        DataType: NodePointerNodeClass
+        Value: 2
+  - Name: WriteDelay
+    Id: g=e96f66dc6d8d356675f51f8d9252cf05
+    Type: BaseDataVariableType
+    DataType: Duration
+    ReferenceType: HasProperty
+  - Name: DeltaObserverEnabled
+    Id: g=8a265d9ed11ba939435b2db1b1c118c5
+    Type: BaseDataVariableType
+    DataType: Boolean
+    ReferenceType: HasProperty
+    Value: true

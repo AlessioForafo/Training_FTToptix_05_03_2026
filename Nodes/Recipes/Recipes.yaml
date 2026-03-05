@@ -1,0 +1,113 @@
+Name: Recipes
+Id: g=2a9f903129d4f5057106f4c5573a6550
+Type: RecipesCategoryFolder
+Children:
+- Name: LegacyRecipeSchema1
+  Id: g=a1bad271da9a5efd302724574e275a72
+  Type: RecipeSchema
+  Children:
+  - Name: Root
+    Id: g=6acef023e1ca799b816578a4235dcde6
+    Type: BaseObjectType
+    Children:
+    - Name: Variable1
+      Id: g=a42df37e84d19766fe07562dce35b6ca
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Variable2
+      Id: g=8073cffb8bc8adc5ff666547184b515d
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: Variable3
+      Id: g=b8f7243a21df67c0272630c74eb5c43a
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Variable4
+      Id: g=e1eb4b2567240f93ceec3e76af93a7b6
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Variable5
+      Id: g=41346c24de82969caf6dbb1c63f9514b
+      Type: BaseDataVariableType
+      DataType: Int32
+  - Class: Reference
+    Target: ns=25;i=27
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=33
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=31
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=35
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=37
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=76
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=62
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=58
+    Direction: Forward
+  - Class: Reference
+    Target: ns=25;i=60
+    Direction: Forward
+  - Name: Store
+    Id: g=18e6e449463549af159235cd6aac3935
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/DataStores/EmbeddedDatabase1"
+    Children:
+    - Name: Kind
+      Id: g=fd95a4132eebb70c3f615bfe541a267d
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: TargetNode
+    Id: g=e5ca41cd2f88817d31a7f947aeac9968
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/Model/RecipesVariables"
+    Children:
+    - Name: Kind
+      Id: g=29daa812f2d37b4a62732a1253d8e4ec
+      Type: PropertyType
+      DataType: NodeId
+  - Name: EditModel
+    Id: g=1aa23ab6520e7d06cc9d9399eb63867b
+    Type: BaseObjectType
+    Children:
+    - Name: Variable1
+      Id: g=ddd5dea86d00f890327f77d753cfffaa
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Variable2
+      Id: g=b080c1f52fcdea0538c599ca3957fd71
+      Type: BaseDataVariableType
+      DataType: Boolean
+    - Name: Variable3
+      Id: g=5c7103fd6517dd3cd2535ee5ee07306b
+      Type: BaseDataVariableType
+      DataType: String
+    - Name: Variable4
+      Id: g=7bf5d73976e073e45b01def1ac71b8d3
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Name: Variable5
+      Id: g=ab974e3d688e87e3561d1730d8172710
+      Type: BaseDataVariableType
+      DataType: Int32

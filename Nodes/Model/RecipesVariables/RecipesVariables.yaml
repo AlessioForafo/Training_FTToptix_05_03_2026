@@ -1,0 +1,25 @@
+Name: RecipesVariables
+Id: g=88c48a2641e9ee41da93b5910057c9e9
+Type: FolderType
+Children:
+- Name: Variable1
+  Id: g=b32865bb64781caf2ab83c5e58528f06
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable2
+  Id: g=424920894c2eab0e6138e10fdf644961
+  Type: BaseDataVariableType
+  DataType: Boolean
+- Name: Variable3
+  Id: g=efd72d8fc30425d3879d262ffc6bf725
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "0"
+- Name: Variable4
+  Id: g=add74a72328d62564d0406e906a6b7e3
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable5
+  Id: g=e8433f9ee2e0ced8c32c3af43c07d4cd
+  Type: BaseDataVariableType
+  DataType: Int32

@@ -1,0 +1,103 @@
+Name: Training_FTToptix_05_03_2026
+Id: g=2cc965840806eedfd57566817430f5cb
+Type: ProjectFolder
+Children:
+- Name: Localization
+  Id: g=a2ef70e00c1ecd0e3870882740070fb4
+  Type: PropertyGroup
+  Children:
+  - Name: Locales
+    Id: g=2cc96e06a4cea7a0832e35ec553af0a4
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US","it-IT","ru-RU"]
+  - Name: LocaleFallbackList
+    Id: g=72c78ff9993ddf8bca5b7d0b1d4b6e9e
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: MeasurementSystemMap
+    Id: g=6934f08dd273ae05848cf9f2f3b7863a
+    Type: BaseDataVariableType
+    DataType: MeasurementSystemMapItem
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+- Name: Authentication
+  Id: g=533652fcf9074ce345848ca4b2c9fa71
+  Type: PropertyGroup
+  Children:
+  - Name: DefaultUserFolder
+    Id: g=35de9ecc7d0ade1eac128a660498126e
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/Security/Users"
+    Children:
+    - Name: Kind
+      Id: g=17aee723d30a75dfab538f08cc17a518
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/FolderType"
+  - Name: AuthenticationMode
+    Id: g=1de15c9402721ef058cbb243e8515c4d
+    Type: BaseDataVariableType
+    DataType: AuthenticationMode
+    Value: 4
+- Name: PasswordPolicy
+  Id: g=39a265ef2d78c7d40042b1309c5e8504
+  Type: PasswordPolicy
+  Children:
+  - Name: MaximumPasswordAge
+    Id: g=59feb170ad95cc89737aa515e5363e8a
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: EnforcePasswordHistory
+    Id: g=56efb9aab1337fd25413a3a5101de9d0
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 1
+  - Name: MinimumPasswordAge
+    Id: g=0d8d8f63deb0f19f20b6a8bdb7964422
+    Type: BaseDataVariableType
+    DataType: UInt16
+  - Name: MinimumPasswordLength
+    Id: g=5bc00337cbc0d9f619d6ea7a03c4076d
+    Type: BaseDataVariableType
+    DataType: Byte
+    Value: 8
+- Name: AlarmConfiguration
+  Id: g=8588efc6059790ca835ebad4d5719b88
+  Type: PropertyGroup
+- File: UI/UI.yaml
+- File: Model/Model.yaml
+- File: Converters/Converters.yaml
+- File: Alarms/Alarms.yaml
+- File: Recipes/Recipes.yaml
+- File: Loggers/Loggers.yaml
+- File: DataStores/DataStores.yaml
+- File: Reports/Reports.yaml
+- File: 'OPC-UA/OPC-UA.yaml'
+- File: MQTT/MQTT.yaml
+- File: CommDrivers/CommDrivers.yaml
+- File: NetLogic/NetLogic.yaml
+- File: Security/Security.yaml
+- File: System/System.yaml
+- File: Translations/Translations.yaml
+- File: Retentivity/Retentivity.yaml
+- Name: RuntimeOptimization
+  Id: g=61885a106cb1bc1e80343c94de1b33ac
+  Type: PropertyGroup
+- Name: LegacyRecipeSchema1
+  Id: g=d7b13a920a9a0627412497a5d4db03ad
+  Type: Alias
+  DataType: NodeId
+  Value: "/Objects/Training_FTToptix_05_03_2026/Recipes/LegacyRecipeSchema1/EditModel"
+  Children:
+  - Name: Kind
+    Id: g=bccb6bc4723340a9e691376b1717b25c
+    Type: PropertyType
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/Recipes/LegacyRecipeSchema1/EditModel"

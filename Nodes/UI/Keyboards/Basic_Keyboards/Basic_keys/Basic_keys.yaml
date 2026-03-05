@@ -1,0 +1,138 @@
+Name: Basic keys
+Id: g=ad1f1746feae3b7b02915ab7dd0af4cc
+Type: FolderType
+Children:
+- Name: BasicTextButton
+  Id: g=f6bd4d6681af137d2e344e3cd5473769
+  Supertype: VirtualKeyboardTextButton
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=4880df7077de012913352571f2672859
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 50.0
+  - Name: Height
+    Id: g=517f8dc48d1acdee403402f4134e2b3f
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 40.0
+- Name: BasicSymbolHorizontalButton
+  Id: g=68005f4547c805f17141ec752912831e
+  Supertype: VirtualKeyboardSymbolButton
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=d7500aeab686fa8ded8c81ad1ce5d86d
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 80.0
+  - Name: Height
+    Id: g=05ccedef8b8753ed7acc03afa39da78b
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 40.0
+  - Name: ImageWidth
+    Id: g=afe4e92b07d63fe7c4f64ae1ff07f49d
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 24.0
+- Name: BasicSymbolVerticalButton
+  Id: g=96b70a31ce8907d97f4e93334bb42cd0
+  Supertype: VirtualKeyboardSymbolButton
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=3867cbf4f754f8d9bc2182de4a77aff5
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 50.0
+  - Name: Height
+    Id: g=bcd4141dca4f70853e8ab7726010186d
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 90.0
+  - Name: ImageWidth
+    Id: g=75a68c97a74b9aede12380f7b203c46b
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 24.0
+  - Name: Symbol
+    Id: g=6d17b5fecef30de5103418612c35d672
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardKeySymbolEnum
+    ModellingRule: Optional
+- Name: BasicSpaceButton
+  Id: g=2e651e55eaf18d0e57db6ff0b8a43b2f
+  Supertype: VirtualKeyboardSymbolButton
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=4298348f6ed6817b3c071ea91c2c5c85
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 410.0
+  - Name: Height
+    Id: g=6d9cc2b430c93f28fd34dc7250052e1a
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 40.0
+  - Name: Symbol
+    Id: g=315a3dc5a1613acc404d305281f073f0
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardKeySymbolEnum
+    ModellingRule: Optional
+    Value: 8
+  - Name: Text
+    Id: g=57f2ba847fed96ac05534b9acbf4afc1
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+  - Name: RightMargin
+    Id: g=8d355fb268cb56dc6f91b7f87313298d
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+  - Name: ImagePath
+    Id: g=b4b0528982df143a69a9b76e19a9a184
+    Type: BaseDataVariableType
+    DataType: ResourceUri
+    ModellingRule: Optional
+    Value: "ns=7;%PROJECTDIR%/res/Space_Outline_24x.svg"
+  - Name: ImageWidth
+    Id: g=df65ed79a2fb50fcdf38e69d6c345d08
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 24.0
+- Name: BasicSwitchPushButton
+  Id: g=6641300c2072d9b10f3d506cd64910c4
+  Supertype: Button
+  ReferenceType: HasComponent
+  Children:
+  - Name: Height
+    Id: g=247cca862a0a7342c232802a659e8cd3
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 40.0
+  - Name: Visible
+    Id: g=43aa62dc22f551245571b53c93a7fa4b
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: Width
+    Id: g=c610fc183ed3f29a975dc0dd3f17f47f
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 80.0

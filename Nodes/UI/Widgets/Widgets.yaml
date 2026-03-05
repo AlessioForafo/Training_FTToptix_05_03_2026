@@ -1,0 +1,112 @@
+Name: Widgets
+Id: g=adb462e135b289a70883a2464564392e
+Type: FolderType
+Children:
+- Name: DisplayUnitaMisura
+  Id: g=cd6e3f61799d114f437c85c1afe147bd
+  Supertype: RowLayout
+  ReferenceType: HasComponent
+  Children:
+  - Name: SpinBox1
+    Id: g=435c597ae71503d11eb462bbf8e00241
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=e94889e904e4515dacf86c55d6ceba32
+      Type: BaseDataVariableType
+      DataType: Double
+      Children:
+      - Name: DynamicLink
+        Id: g=c78443c9c3f8fb4ec39696043f4ae782
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../PLCVariable"
+        Children:
+        - Name: Mode
+          Id: g=b1de783986652484794baaefcf705a4a
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          ModellingRule: Optional
+          Value: 2
+        - Name: EUMode
+          Id: g=634ed28c705166a3b49f0750d8c87363
+          Type: BaseVariableType
+          DataType: DynamicLinkEUMode
+    - Name: Width
+      Id: g=bbf93e5b2ab306456523a04fece6b84b
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+    - Name: ShowButtons
+      Id: g=4d4becbcf1425ea58909fb393c96fd08
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+    - Name: Format
+      Id: g=98028f528c9b619395b8ef0776cf92b8
+      Type: BaseDataVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "f2"
+  - Name: Label1
+    Id: g=fef5bf2ba7058977df0ac64c8193e853
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=dda2f3ffa34615f3f73a3acf649509e2
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: DynamicLink
+        Id: g=f58e17c457d538a31168112caaf53bee
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../PLCVariable/EngineeringUnits/DisplayName"
+        Children:
+        - Name: EUMode
+          Id: g=0f908840aef1ff88ed3fc6c0949d6bb6
+          Type: BaseVariableType
+          DataType: DynamicLinkEUMode
+    - Name: VerticalAlignment
+      Id: g=5deac96c871680bd154b70befefe899e
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+  - Name: PLCVariable
+    Id: g=4b63c03d8e839b3ed9c88de205b6b246
+    Type: AnalogItemType
+    DataType: Float
+    Children:
+    - Name: EURange
+      Id: g=3d1e8321125809cef96a3a6e7dcce7fe
+      Type: RangeType
+      DataType: Range
+      Children:
+      - Name: Low
+        Id: g=842379e903dfda2d4ae7546dbe175fda
+        Type: BaseDataVariableType
+        DataType: Double
+      - Name: High
+        Id: g=2ab3c12190ce2cee9e0e9e80b1c70a27
+        Type: BaseDataVariableType
+        DataType: Double
+    - Name: EngineeringUnits
+      Id: g=a1f9881dd8dec368da1968e3e29f8581
+      Type: EUInformationType
+      DataType: EUInformation
+      Children:
+      - Name: UnitId
+        Id: g=6606904814445360e9c95029589ebd54
+        Type: BaseDataVariableType
+        DataType: Int32
+        Value: -1
+      - Name: DisplayName
+        Id: g=9dcd21baf5b873cc25159b30f176f2b8
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+      - Name: Description
+        Id: g=9f2d160ce68520add4f4712c5080f066
+        Type: BaseDataVariableType
+        DataType: LocalizedText

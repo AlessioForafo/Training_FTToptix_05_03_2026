@@ -1,0 +1,29 @@
+Name: 'OPC-UA'
+Id: g=60c84438c7a99a3df6dc86a012bdfc3d
+Type: OPCUACategoryFolder
+Children:
+- Name: OPCUAServer
+  Id: g=410a57db6a9959898c1c444dd6a9ed71
+  Type: OPCUAServer
+  Children:
+  - Name: EndpointURL
+    Id: g=fcd6551d01310841aefc3b4d1eeff026
+    Type: PropertyType
+    DataType: ResourceUri
+    Value: "opc.tcp://localhost:59100"
+  - Name: NodesToPublish
+    Id: g=d81cb3c1de686a0ec4ecaa3d993b9d99
+    Type: BaseObjectType
+  - Name: MinimumMessageSecurityMode
+    Id: g=41b2fafaff77e692c41b5e5b3af0521d
+    Type: PropertyType
+    DataType: MessageSecurityModeEnum
+  - Name: MinimumSecurityPolicy
+    Id: g=ea260ac85c1117610cb1993656dbb66f
+    Type: PropertyType
+    DataType: SecurityPolicyEnum
+  - Name: CertificateIsExpired
+    Id: g=aefeb7af633ac9907ce187744e584efc
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read

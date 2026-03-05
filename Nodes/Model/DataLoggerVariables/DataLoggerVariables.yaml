@@ -1,0 +1,21 @@
+Name: DataLoggerVariables
+Id: g=62523d19f1292836f4e6b070db4c4aa3
+Type: FolderType
+Children:
+- Name: Variable1
+  Id: g=4e0ec9e46e0db446bc9baee0a006ce68
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable2
+  Id: g=a6fcb606a2d65a81573daabe90dacd80
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable3
+  Id: g=cecb8cb17b1d9fa642046a372cbb8b63
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: QueryGriglia
+  Id: g=f5acba81bba1f0d09c82d5baaabf3a0d
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "SELECT * FROM DataLogger1"

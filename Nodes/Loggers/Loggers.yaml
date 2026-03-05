@@ -1,0 +1,227 @@
+Name: Loggers
+Id: g=11f96286e555775ecc19939ebb1e7407
+Type: LoggersCategoryFolder
+Children:
+- Name: DataLogger1
+  Id: g=12b455c00dde4a9e9a9d7803f546b5d1
+  Type: DataLogger
+  Children:
+  - Name: SamplingMode
+    Id: g=fba63d22fd93d801fcdc4ea2e6c97bab
+    Type: PropertyType
+    DataType: SamplingModeEnum
+    Value: 1
+  - Name: Store
+    Id: g=ad1402d41d9ff513f39eacccdc019dc2
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/DataStores/EmbeddedDatabase1"
+    Children:
+    - Name: Kind
+      Id: g=d7ba13b2af1463d9794699d108254c56
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/Store"
+  - Name: VariablesToLog
+    Id: g=d9ca3e1754f9d91f8b4fa0b8b520d8d8
+    Type: BaseObjectType
+    Children:
+    - Name: Variable1
+      Id: g=f3f4ab17b0b533f54b428579e3ef6c44
+      Type: VariableToLog
+      DataType: BaseDataType
+      Children:
+      - Name: LastValue
+        Id: g=dc92abd213b1a42d4d416ea525608e3b
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=a2b96bd9a7284fd7be2fe3e6ad44017e
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=f07ab05a64de623c66bc91c692a69491
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=4022c7bb00e6dae47f7afd0f25e73589
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Model/DataLoggerVariables/Variable1"
+        Children:
+        - Name: Mode
+          Id: g=eac3b75ede92d9269cfc128c42394d28
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: Variable2
+      Id: g=7e2c8bc236a475d67433b3224c97b47c
+      Type: VariableToLog
+      DataType: BaseDataType
+      Children:
+      - Name: LastValue
+        Id: g=51011b1b48fd3b6e542b07d40d143ad5
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=3c1d6b0d5f84eb9110c0b53ddd5d7985
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=561b4249d959bada3e10bca233d732d1
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=e2b4311c14503eca7adde116783abd06
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Model/DataLoggerVariables/Variable2"
+        Children:
+        - Name: Mode
+          Id: g=3997da7d9373bd35ff6cb7c1a4ca3876
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: Variable3
+      Id: g=afec7373971d465c5323bb60b5866c8c
+      Type: VariableToLog
+      DataType: BaseDataType
+      Children:
+      - Name: LastValue
+        Id: g=2901a081211b0a13d22806631f370f01
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=69f1651f729cee01b9deb883a87be74a
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=a0b84de42b6c9f2b55d3b23bb9b4ab79
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=30b402c550be49b9e7cee24c5358775a
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../Model/DataLoggerVariables/Variable3"
+        Children:
+        - Name: Mode
+          Id: g=a24f0a651a7077d95b4dab8e039044e6
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: Sine
+      Id: g=eee13ec333dbcc89248c38e881b0d9a7
+      Type: VariableToLog
+      DataType: BaseDataType
+      Children:
+      - Name: LastValue
+        Id: g=19f25149b11426493bb9b188073c9240
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=f0525d804e47c034eb53f3401e88937a
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=1f2c5b806149236ba3a0897d6d84ba08
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=c7e4c064d86bdc210f4dbc30e38aeea6
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../NetLogic/VariablesSimulator/Sine"
+        Children:
+        - Name: Mode
+          Id: g=d5ec8682b514f60b1b2b1850ecd5eee5
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: Cosine
+      Id: g=cecc856bbb8b33bd83eb2aef39e09769
+      Type: VariableToLog
+      DataType: BaseDataType
+      Children:
+      - Name: LastValue
+        Id: g=678ca052a7f813b1d2c648684881cbfb
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=d55b94b62f7d871cb2a59aaa12250dc7
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=4f4d2f1646f6689e406634d4fe91f806
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=b873ed16d4f203a92ba87ae8cbc0c199
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../NetLogic/VariablesSimulator/Cosine"
+        Children:
+        - Name: Mode
+          Id: g=774e8b0bfb07fb70d26a0998b661a52e
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+    - Name: Ramp
+      Id: g=596e5c8e1f955601ed9f176ce9082d5f
+      Type: VariableToLog
+      DataType: BaseDataType
+      Children:
+      - Name: LastValue
+        Id: g=1ef4462983b3e6e89c59b88685d53a02
+        Type: PropertyType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Name: Timestamp
+        Id: g=7c6b2444b6f2081d45fb73cb04eb3b79
+        Type: PropertyType
+        DataType: UtcTime
+        AccessLevel: Read
+      - Name: LastOperationCode
+        Id: g=10dbdab20e98ee0b05d4925df0df3ba7
+        Type: PropertyType
+        DataType: StatusCode
+        AccessLevel: Read
+      - Name: DynamicLink
+        Id: g=229b4515505f196dca0e913227a8131c
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../../../../NetLogic/VariablesSimulator/Ramp"
+        Children:
+        - Name: Mode
+          Id: g=f65fd733a245f3b96b9bb2b3db52d7e9
+          Type: BaseVariableType
+          DataType: DynamicLinkMode
+          Value: 2
+  - Class: Reference
+    Target: ns=11;i=21
+    Direction: Forward
+  - Name: LogLocalTime
+    Id: g=4a3f91eba9c4e6a2f8a3bd24431612d2
+    Type: PropertyType
+    DataType: Boolean
+    Value: true
+  - Name: SamplingPeriod
+    Id: g=edd9679738ffda7f1d040d8eb55fe4d5
+    Type: PropertyType
+    DataType: Duration
+    Value: "0:00:00:01.0000000"

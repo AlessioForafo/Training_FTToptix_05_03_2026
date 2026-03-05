@@ -1,0 +1,290 @@
+Name: DataStores
+Id: g=a98c9c4d2d03d48c12400271817b1a63
+Type: DataStoresCategoryFolder
+Children:
+- Name: EmbeddedDatabase1
+  Id: g=b14e71211732920542358e1b58405c73
+  Type: SQLiteStore
+  Children:
+  - Name: Tables
+    Id: g=ccef3dfe31fa30d66fa2eef93f9dca27
+    Type: BaseObjectType
+    Children:
+    - Name: DataLogger1
+      Id: g=9ef81696cc90a5b902af5b7851c272a8
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=972f66e26e1e631464e3c3663504c9f2
+        Type: BaseObjectType
+        Children:
+        - Name: Timestamp
+          Id: g=f6f50d89602b6d3b2815cd65a36fe161
+          Type: StoreColumn
+          DataType: UtcTime
+        - Name: LocalTimestamp
+          Id: g=5a25a281ed9aea42ce1922036e7ddc6f
+          Type: StoreColumn
+          DataType: DateTime
+        - Name: Variable1
+          Id: g=b97c7b75c8bfcdf8c222a730f1c70c64
+          Type: StoreColumn
+          DataType: Int32
+        - Name: Variable2
+          Id: g=9692e1f02fdae7c5fe8f61c6361d739b
+          Type: StoreColumn
+          DataType: Int32
+        - Name: Variable3
+          Id: g=45729aa180640a9e8c393293213f098f
+          Type: StoreColumn
+          DataType: Int32
+        - Name: Sine
+          Id: g=66d260d28baaf0b831c1b07013096321
+          Type: StoreColumn
+          DataType: Int32
+        - Name: Cosine
+          Id: g=b340dc6f2c81caa94d2ee13ea3face39
+          Type: StoreColumn
+          DataType: Int32
+        - Name: Ramp
+          Id: g=c6d875cbe79f701567fb2e44fed16c84
+          Type: StoreColumn
+          DataType: Int32
+    - Name: LegacyRecipeSchema1
+      Id: g=f78a8649f88941453c9800f768e183c0
+      Type: SQLiteStoreTable
+      Children:
+      - Class: Reference
+        Target: ns=13;i=12
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=15
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=21
+        Direction: Forward
+      - Class: Reference
+        Target: ns=13;i=20
+        Direction: Forward
+      - Name: Columns
+        Id: g=244dc775ef28b1d2a9cc13d8e6fc3c1f
+        Type: BaseObjectType
+        Children:
+        - Name: Name
+          Id: g=031cf912f56d0c3bc7bfe2dd5baacb51
+          Type: StoreColumn
+          DataType: String
+        - Name: /Variable1
+          Id: g=c7ca636e295cbf34aeee735d018f6ecd
+          Type: StoreColumn
+          DataType: Int32
+        - Name: /Variable2
+          Id: g=408b04dd6d4bf7106fe4fedf87f372ab
+          Type: StoreColumn
+          DataType: Boolean
+        - Name: /Variable3
+          Id: g=12e911631c0ffa5f4e890ccdb0b235c7
+          Type: StoreColumn
+          DataType: String
+        - Name: /Variable4
+          Id: g=7ddc6c574cab8b6594f59b59fd3ed8d5
+          Type: StoreColumn
+          DataType: Int32
+        - Name: /Variable5
+          Id: g=863bed1aaae0a4b61a32c8f782909440
+          Type: StoreColumn
+          DataType: Int32
+  - Class: Reference
+    Target: ns=20;i=30
+    Direction: Forward
+  - Class: Reference
+    Target: ns=20;i=33
+    Direction: Forward
+  - Name: MaxColumnNameLength
+    Id: g=656e7d73e6acc7d41b7bb2a4af108f47
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=2ce667f7e05013694cea7a328e62de58
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=6af7b50a3e2c384967399d7f608b6e9a
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=067d11c257692c150ff70a38c6f65bdb
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=13;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=67
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=59
+    Direction: Forward
+  - Name: Filename
+    Id: g=7bd228b35d36b197f0ab2f84806fe736
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "DB_Progetto"
+- Name: ODBCDatabase1
+  Id: g=6e22b5ffa578259421b21160ad040f08
+  Type: ODBCStore
+  Children:
+  - Name: Tables
+    Id: g=4fbda38a66c5b1403368438afac57050
+    Type: BaseObjectType
+  - Name: Type
+    Id: g=1d381023e33468a9535297350547482a
+    Type: PropertyType
+    DataType: DBMSType
+    Value: 2
+  - Name: Username
+    Id: g=7c6b6a1ecdde771d70738be8eebd0b9e
+    Type: PropertyType
+    DataType: String
+  - Name: Password
+    Id: g=9bcc0347e19ddc371301cbbd8ada05c8
+    Type: PropertyType
+    DataType: Password
+  - Name: SFEnabled
+    Id: g=60cd627a6ced2c5655db81d73416461d
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: SFBufferMaxSize
+    Id: g=6716ae6f8be8f0106e6f76d63229dc84
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 1000
+  - Name: SFBufferUsage
+    Id: g=7a5f7ff0aabc07ff59dd3d32f7b45be2
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: SFBufferOverflow
+    Id: g=25fff0b42c93f6de08e779d07c552fc7
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: SFBufferOverwrite
+    Id: g=1aee6af65d360539a9ae0c6a60d86980
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: MaxColumnNameLength
+    Id: g=79174835ff959f97a4802184450aeed7
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: MaxColumnCount
+    Id: g=6f76f315d271d306f0a5232ade61a476
+    Type: BaseDataVariableType
+    DataType: UInt32
+    AccessLevel: Read
+  - Name: DataTypeCompatibilityMap
+    Id: g=aeaf60b57422983f1867c7400d309687
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+    ValueRank: OneOrMoreDimensions
+    ArrayDimensions: [0,0]
+  - Name: Status
+    Id: g=38b75b70eea2b5b538c7862a534b2575
+    Type: PropertyType
+    DataType: StoreStatus
+    AccessLevel: Read
+    Value: 2
+  - Class: Reference
+    Target: ns=13;i=22
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=67
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=6
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=8
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=25
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=38
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=41
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=44
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=53
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=55
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=57
+    Direction: Forward
+  - Class: Reference
+    Target: ns=13;i=59
+    Direction: Forward
+  - Name: Server
+    Id: g=6131c8e3ab7f6a3a6c523fbec7cf908b
+    Type: PropertyType
+    DataType: String
+    Value: "GJ9SSL3\\SQLEXPRESS"
+  - Name: Database
+    Id: g=155afd08968bdd89d8083b77414b9a34
+    Type: PropertyType
+    DataType: String
+    Value: "CorsoVerona"

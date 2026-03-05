@@ -1,0 +1,2297 @@
+Name: LoginFormComponents
+Id: g=1e198511d32bbb16eea07a254cf79831
+Type: FolderType
+Children:
+- Name: Login
+  Id: g=ce814fddddd607c776a3b9a6e0b90c27
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=ff5e5ba7f569fbe8fd2bf989771bfe6c
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Height
+    Id: g=85b416ce07c1ea7a32a5f2a8b16c04e1
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: VerticalLayout
+    Id: g=6e89d51c5589fb0c8fe85a9fcaa3e405
+    Type: ColumnLayout
+    Children:
+    - Name: Width
+      Id: g=8d2d6a8f8a6d1c06aa1ae5628dbf2c8e
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=ef2cc5c0aad15be3f3ffa44dd7f4b507
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: HorizontalAlignment
+      Id: g=837cd13ffdfe03d5449ae7c34c5bab3a
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=fc1cd54a2a480d165eed04bf421c05f8
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: Username
+      Id: g=aecc2ed64f6995f2a3a988801174b427
+      Type: ComboBox
+      Children:
+      - Name: Text
+        Id: g=97bdcd8b3c8f83384e37dca4e3eeb043
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+      - Name: Model
+        Id: g=7de24cf5624a7328aba8143dbda62bac
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: ItemKind
+          Id: g=2134d71b6aed6d5794d3d979ac1dc4ab
+          Type: PropertyType
+          DataType: NodeId
+        - Name: Kind
+          Id: g=184481af55d8928d115188d3a96aa167
+          Type: PropertyType
+          DataType: NodeId
+        - Name: DynamicLink
+          Id: g=2c056c03c7c3d11ce75d77f03bcf4fdf
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "{Users}@NodeId"
+      - Name: SelectedValue
+        Id: g=e8325047f708e45e509903c8ee6aa701
+        Type: BaseDataVariableType
+        DataType: BaseDataType
+      - Name: SelectedItem
+        Id: g=992c791b9bd1fbf53bd6daeffce543d0
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Id: g=c5826ba729651b03bae387cd8f2ab66f
+          Type: PropertyType
+          DataType: NodeId
+      - Name: UISelectedItem
+        Id: g=d94a2cd5510f496bb86398e178e2a9b2
+        Type: BaseDataVariableType
+        DataType: NodeId
+        AccessLevel: Read
+      - Name: UISelectedValue
+        Id: g=62c2e5fe700259d35831cb535a83b7fa
+        Type: BaseDataVariableType
+        DataType: BaseDataType
+        AccessLevel: Read
+      - Class: Reference
+        Target: ns=3;i=480
+        Direction: Forward
+      - Name: Width
+        Id: g=b7bcc255c52137e0a54d99dedf815ddb
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 150.0
+      - Name: Item
+        Id: g=8b7bade25a8d81fe24da561131b04107
+        Type: Alias
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Id: g=a0f010557983f61d633f2f1a456b6660
+          Type: PropertyType
+          DataType: NodeId
+      - Name: HorizontalAlignment
+        Id: g=aa033db9ddf8120ea1ee41feed9d2410
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Mode
+        Id: g=77ba40594c19fc567642a2060a440dd8
+        Type: BaseVariableType
+        DataType: ComboBoxModeEnum
+        Value: 2
+    - Name: Password
+      Id: g=f2f110c3be278934b34beb1814572b24
+      Type: TextBox
+      Children:
+      - Name: Text
+        Id: g=df70156235dc1cca6d45048e009ae6ea
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+      - Name: Width
+        Id: g=b9c103831f2b18f93b959aa6de5726a6
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 150.0
+      - Name: HorizontalAlignment
+        Id: g=3a05bf2d7b801821d3a750af0c998c37
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: PlaceholderText
+        Id: g=92d8a26a6d75dbab69918d228891cc92
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":7,"TextId":"Password"}
+      - Name: ContentType
+        Id: g=2b55fc39a2a9203e6168fd16e434b0c2
+        Type: BaseVariableType
+        DataType: InputTypeEnum
+        ModellingRule: Optional
+        Value: 1
+      - Name: ValueChangeBehaviour
+        Id: g=8dbef03c21a4d026d104161f347f0a74
+        Type: BaseDataVariableType
+        DataType: ValueChangeBehaviour
+        ModellingRule: Optional
+        Value: 1
+    - Name: LoginButton
+      Id: g=d48b9e3173b64d6629aef027107f1fd4
+      Type: Button
+      Children:
+      - Name: Text
+        Id: g=9e6bc242299a7b541ae70062000d86c7
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":7,"TextId":"Login"}
+      - Name: HorizontalAlignment
+        Id: g=079b20d2c9f8efe5d9a9da6121204770
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Appearance
+        Id: g=b09d95bcc7cd6c25e62a7d8862e3ee3e
+        Type: BaseVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "accent"
+      - Name: LeftMargin
+        Id: g=9f71abb0b1379911895276caeb8636b8
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+      - Name: RightMargin
+        Id: g=4618fd89dce12978282519824707e27d
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+      - Name: MouseClickEventHandler1
+        Id: g=aa29c23d7aa7eaaa892509e36a75bcac
+        Type: EventHandler
+        Children:
+        - Name: ListenEventType
+          Id: g=99804b3d2955f5385e6bc831b13ebdb6
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+        - Name: MethodsToCall
+          Id: g=c5b0c912195cea2834461d36dce59e6e
+          Type: BaseObjectType
+          Children:
+          - Name: MethodContainer1
+            Id: g=c196d2eb85f6acb363c977ddddc5d7bc
+            Type: BaseObjectType
+            Children:
+            - Name: ns=2;ObjectPointer
+              Id: g=4e2395c8458c57152223967dfcb09602
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Id: g=36a04c89f5108be030f9fb00716735b2
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Id: g=1f203ca52947c0750a5f874e2b04c01a
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../LoginButtonLogic@NodeId"
+                Children:
+                - Name: Mode
+                  Id: g=330afaa45e8025b7aa0cdd778927d651
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=2;Method
+              Id: g=a204048364b3fb594b0ed6ae69ec7665
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "PerformLogin"
+            - Name: InputArguments
+              Id: g=8bbdfeaaf7be5005380bf1decd816d3f
+              Type: BaseObjectType
+              Children:
+              - Name: username
+                Id: g=e67670f1370831d07cbb091d94c77cab
+                Type: BaseDataVariableType
+                DataType: String
+                Children:
+                - Name: DynamicLink
+                  Id: g=6c3ef501984fef5a9a69a480742c5c85
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "../../../../../../Username/Text"
+                  Children:
+                  - Name: Mode
+                    Id: g=20f8d6c3fa29f11094d506a0f86c53d7
+                    Type: BaseVariableType
+                    DataType: DynamicLinkMode
+                    ModellingRule: Optional
+                    Value: 2
+              - Name: password
+                Id: g=1134764a01c83c70bf1ed16f8e3a0fde
+                Type: BaseDataVariableType
+                DataType: String
+                Children:
+                - Name: DynamicLink
+                  Id: g=55f33f7c3ae14afcba4ec00d5fde1537
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "../../../../../../Password/Text"
+                  Children:
+                  - Name: Mode
+                    Id: g=dfc7b4206eeaedf2effcad370fb956bd
+                    Type: BaseVariableType
+                    DataType: DynamicLinkMode
+                    ModellingRule: Optional
+                    Value: 2
+        - Name: EventArguments
+          Id: g=104123644bbfc103674e09aa96609057
+          Type: MouseClickEvent
+          Children:
+          - Name: EventId
+            Id: g=c7965f98fab433694d09c1592f49e1ed
+            Type: PropertyType
+            DataType: ByteString
+          - Name: EventType
+            Id: g=50a2d46bf7b3244d5f616d9fa5878854
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceNode
+            Id: g=d80a4a6d6ee3a15b573463d7b032235a
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceName
+            Id: g=3edb2c229b378ba4440ff4e1e81f6b8f
+            Type: PropertyType
+            DataType: String
+          - Name: Time
+            Id: g=d4a4e572ebd704ef7af2e9ea788fb9ff
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: ReceiveTime
+            Id: g=dad86d8612ec6e2a1f9a60a64b16d789
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: Message
+            Id: g=3dea07304172f5326e3d09da5609dd35
+            Type: PropertyType
+            DataType: LocalizedText
+          - Name: Severity
+            Id: g=310190561ee5ad96a047175267d1b446
+            Type: PropertyType
+            DataType: UInt16
+      - Name: LoginButtonLogic
+        Id: g=8555362037e0bf3b72d36ede85e86be4
+        Type: NetLogic
+        Children:
+        - Class: Method
+          Name: PerformLogin
+          Id: g=06c86d6eafb8c07f9b880b6b3e76fac3
+          Children:
+          - Name: ns=0;InputArguments
+            Id: g=d061bbc0043d45d8b92ff82df61e9de0
+            Type: BaseVariableType
+            DataType: Argument
+            ReferenceType: HasProperty
+            ValueRank: OneDimension
+            ArrayDimensions: [0]
+            Value: [{"TypeId":{"Id":296},"Body":{"Name":"username","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"password","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: LoginFormOutputMessage
+      Id: g=bcac5c0d4b7f548e86a79a776b47b02a
+      Type: Label
+      Children:
+      - Name: TopMargin
+        Id: g=b8001236a89aa51b72100612257850eb
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 10.0
+      - Name: HorizontalAlignment
+        Id: g=25da61c16f3a8475e8986c3f2b8e894e
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Message
+        Id: g=90207af9e2351985cdbee1ced1e1f925
+        Type: BaseDataVariableType
+        DataType: String
+        Children:
+        - Name: KeyValueConverter1
+          Id: g=3d42d0fcd671f7a87139351b51b30503
+          Type: ValueMapConverter
+          Children:
+          - Name: Source
+            Id: g=8e9d81f27b35d5f3b9843e8579e76dff
+            Type: BaseDataVariableType
+            DataType: BaseDataType
+            ReferenceType: HasSource
+            Children:
+            - Name: DynamicLink
+              Id: g=f38834a5ebfb319ee5f1b6ae67cec5a4
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../LoginResultCode"
+          - Name: ns=2;Pairs
+            Id: g=6f58bf40a2f2a33cef2c4bac2f6716ed
+            Type: BaseObjectType
+            ModellingRule: None
+            Children:
+            - Name: Pair
+              Id: g=19cdcb3bb986d82def12f33d0e19079e
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=a170f9d1a1d408d7eaf86c28b2ada24a
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+              - Name: Value
+                Id: g=36868842d34fa20dfa4d77a58cd17beb
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormLoginSuccessful"}
+            - Name: Pair1
+              Id: g=90dbc137b97d7b150c9f6e1610b7a7e8
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=9aca935011a50afe9e9acc07a2487eae
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 1
+              - Name: Value
+                Id: g=8e833fd7dddf54f0810a9271ede3199b
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormAuthenticationFailed"}
+            - Name: Pair2
+              Id: g=a9880b30b6dda4c1fce0daaa94fa7bac
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=7b04d2db460febc55df50fd339da50fb
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 2
+              - Name: Value
+                Id: g=6170b27bbd2afb93f2975632aed01725
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormPasswordExpired"}
+            - Name: Pair3
+              Id: g=b35ee3724d082188068e8a7df4b45451
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=4d73cbffcb49cf5619e7fc4f9d50bda2
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 3
+              - Name: Value
+                Id: g=d43a842ec9b405726ba9fc81fae174f1
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormAuthenticationFailed"}
+            - Name: Pair4
+              Id: g=20da1738ecce1388c80cff6f6a78fa2e
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=bef07d4d5f4b5b6449b95c671c7339c0
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 4
+              - Name: Value
+                Id: g=d3de8233f768faebab85f4e457be698c
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormAuthenticationFailed"}
+            - Name: Pair5
+              Id: g=4aba186d75fe1f6438fa0fd524afedfc
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=a1aeb07ffb8f4b59bb78346c5249a07e
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 5
+              - Name: Value
+                Id: g=7620cd44f8ef499b7e288e54ae223f0a
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormAuthenticationFailed"}
+            - Name: Pair6
+              Id: g=f5b685785f35716f38794a8360a83c50
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=d565954dfd94b35b1049585a3b1d59e2
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 6
+              - Name: Value
+                Id: g=c2e4004a53184a28fb84085cc9c3559f
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormAuthenticationFailed"}
+            - Name: Pair7
+              Id: g=4adbb71ff546c8842fbe020e21ad9e63
+              Type: ValueMapPair
+              ModellingRule: None
+              Children:
+              - Name: Key
+                Id: g=621b0b8112896b840277484c86b5ef61
+                Type: BaseDataVariableType
+                DataType: UInt32
+                ModellingRule: None
+                Value: 7
+              - Name: Value
+                Id: g=d546676fc659d6391bee723d4d50bfa9
+                Type: BaseDataVariableType
+                DataType: LocalizedText
+                ModellingRule: None
+                Value: {"NamespaceIndex":7,"TextId":"LoginFormInvalidAuthenticationModeForUser"}
+      - Name: LoginResultCode
+        Id: g=652c13694af52e7bcabf4423d4f30420
+        Type: BaseDataVariableType
+        DataType: Int32
+      - Name: Text
+        Id: g=32419f4377d0b0b57e044687f5fa0238
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        Children:
+        - Name: DynamicLink
+          Id: g=901a77c274042ee04231684c1b490fd5
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "../Message"
+      - Name: LoginFormOutputMessageLogic
+        Id: g=af6e6a7bc2dcc94afa0fd5a04b45d346
+        Type: NetLogic
+        Children:
+        - Class: Method
+          Name: SetOutputMessage
+          Id: g=73cc6b07658e15dcd44f2d991a88a89b
+          Children:
+          - Name: ns=0;InputArguments
+            Id: g=151553a84567d05774cb7681dba34b41
+            Type: BaseVariableType
+            DataType: Argument
+            ReferenceType: HasProperty
+            ValueRank: OneDimension
+            ArrayDimensions: [0]
+            Value: [{"TypeId":{"Id":296},"Body":{"Name":"resultCode","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: HorizontalAlignment
+      Id: g=64f5af0c633f8b4bc32cb366424f364c
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=38c5acb3f5609c7f6cabf84509646129
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalGap
+      Id: g=f2d55d66bd324862767b0b0a1c732673
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: ContentAlignment
+      Id: g=667d328e26a2ade1581227111bcf4230
+      Type: BaseVariableType
+      DataType: ContentVerticalAlignment
+      ModellingRule: Optional
+      Value: 1
+  - Name: Users
+    Id: g=22f859e41b7fdb6ef3a78d3e14b15d3c
+    Type: Alias
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=11ecfe8b27cb7b37fefbe48451208481
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/FolderType"
+  - Name: PasswordExpiredDialogType
+    Id: g=b0f08e2fdc7a3138201e2dd08a0d6303
+    Type: Alias
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/LoginForm/LoginFormComponents/LoginPasswordExpiredDialog"
+    Children:
+    - Name: Kind
+      Id: g=1951b850ca26c706b8642b177df2ff8b
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container/Dialog"
+  - Name: HorizontalAlignment
+    Id: g=872a5216fb9a51c5319c5c159a4bc871
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=2b6c00615867f9ee4ada76c8e1924e60
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+- Name: LoginPasswordExpiredDialog
+  Id: g=53b1bd1b17b4de66926108a7dfdf143e
+  Supertype: Dialog
+  ReferenceType: HasComponent
+  Children:
+  - Class: Reference
+    Target: ns=3;i=519
+    Direction: Forward
+  - Name: Width
+    Id: g=d80d35cba8379673e6b6ceccf78eac9a
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Height
+    Id: g=3e3f544721fa4036a91574cd1520b453
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Background
+    Id: g=a2158ce0aca47f8badfe1a3e41160020
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=d56e99d6e5e15b6e72e9446dc96b2aea
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=a3f44ed002aa9ae94193d671be49d64d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: FillColor
+      Id: g=6a8b02cdb67d68dacae57886996a2a8d
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#dcdcdc"
+    - Name: HorizontalAlignment
+      Id: g=34cea8fc87266112583be9785971e0d2
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=d8e2e6af1f0172f7e3285a9ab4ac76e5
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: Label1
+      Id: g=b0a3516705c04014fa5721de0a47adb9
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=c48b7b6de00376223b7850335763e9f2
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":7,"TextId":"Your password is expired. Please enter a new one"}
+      - Name: HorizontalAlignment
+        Id: g=c28792485e256816ed11fe81581ce441
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: TopMargin
+        Id: g=bf8309e39cc83c9d70ee79653b72aea9
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 5.0
+      - Name: TextColor
+        Id: g=5a04328febb97b3a918951babfe60acb
+        Type: BaseDataVariableType
+        DataType: Color
+        ModellingRule: Optional
+        Value: "#ff0000"
+      - Name: Width
+        Id: g=e84efb45f98ebeb82ab3cb9ef3c8e2f8
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 249.0
+      - Name: TextHorizontalAlignment
+        Id: g=00047394b01f424f8f15aec772a3a979
+        Type: BaseVariableType
+        DataType: TextHorizontalAlignment
+        ModellingRule: Optional
+        Value: 1
+      - Name: WordWrap
+        Id: g=485d2d7c79abaf7d9659f9f1edab08eb
+        Type: BaseDataVariableType
+        DataType: Boolean
+        ModellingRule: Optional
+        Value: true
+    - Name: LoginChangePasswordForm1
+      Id: g=d6c44aee1d2597d5b70324986be98755
+      Type: LoginChangePasswordForm
+      Children:
+      - Name: Label1
+        Id: g=c6f2f3991bb3ef6d8f1b49641588d9eb
+        Type: Label
+      - Name: OldPassword
+        Id: g=3367d7b213492195e09e7a9c3a0494c3
+        Type: TextBox
+        Children:
+        - Name: Text
+          Id: g=94145531b3c0493fd349a1901e936043
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: ValueChangeBehaviour
+          Id: g=bf6bb72db0ab40f55ee60b5e1cbb54b6
+          Type: BaseDataVariableType
+          DataType: ValueChangeBehaviour
+          ModellingRule: Optional
+          Value: 1
+      - Name: Label2
+        Id: g=87a989ccdb68283c4970f0764e68becc
+        Type: Label
+      - Name: NewPassword
+        Id: g=0b81fa41eb53e843b04edb02add9118d
+        Type: TextBox
+        Children:
+        - Name: Text
+          Id: g=a2bd96b7d307f380d6e0ad95d5deb0e4
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: ValueChangeBehaviour
+          Id: g=dc11a04797725b241f60b769c7e1e6fa
+          Type: BaseDataVariableType
+          DataType: ValueChangeBehaviour
+          ModellingRule: Optional
+          Value: 1
+      - Name: Label3
+        Id: g=f4c7b1413977b723235b9faa2b48e4b5
+        Type: Label
+      - Name: ConfirmPassword
+        Id: g=b13633ac56aee65da13ad1c1145645f1
+        Type: TextBox
+        Children:
+        - Name: Text
+          Id: g=91d8a214576ce742f271217b69f67059
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: ValueChangeBehaviour
+          Id: g=f5424514776196e5cc6703f7accfeaec
+          Type: BaseDataVariableType
+          DataType: ValueChangeBehaviour
+          ModellingRule: Optional
+          Value: 1
+      - Name: ChangePasswordButton
+        Id: g=1561ba573eb5cea7d15c9bb65af8199c
+        Type: Button
+        Children:
+        - Name: LoginChangePasswordButtonLogic
+          Id: g=5edadfd408a6aa1c820f8d82109f5423
+          Type: NetLogic
+          Children:
+          - Class: Reference
+            Target: g=f1305c0ed1577b7b4e4d535c1be4762a
+            Direction: Forward
+        - Name: MouseClickEventHandler1
+          Id: g=c418594992dd2d94d60343b775fba22f
+          Type: EventHandler
+          Children:
+          - Name: ListenEventType
+            Id: g=89b1cc069a4d022b3bf3bb76fb27ebba
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+          - Name: MethodsToCall
+            Id: g=c363ef7315737eb32d0748469176f085
+            Type: BaseObjectType
+            Children:
+            - Name: MethodContainer1
+              Id: g=a9ade24a7414a1afdc925ebec21173f5
+              Type: BaseObjectType
+              Children:
+              - Name: ObjectPointer
+                Id: g=9c6d3a1a63c8d0f398e6afc0de1e926a
+                Type: NodePointer
+                DataType: NodeId
+                Children:
+                - Name: Kind
+                  Id: g=c480c58ce672d62170b7b53c6e809735
+                  Type: PropertyType
+                  DataType: NodeId
+                  Value: "/Types/ObjectTypes/BaseObjectType"
+                - Name: DynamicLink
+                  Id: g=98dab6ab4602662fa848feff15f52928
+                  Type: DynamicLink
+                  DataType: NodePath
+                  Value: "../../../../LoginChangePasswordButtonLogic@NodeId"
+                  Children:
+                  - Name: Mode
+                    Id: g=9ee4e23cc92453d7170a4dcacfc26af0
+                    Type: BaseVariableType
+                    DataType: DynamicLinkMode
+                    ModellingRule: Optional
+                    Value: 2
+              - Name: Method
+                Id: g=ad2e15e18aeaf92263e617d082a48338
+                Type: BaseDataVariableType
+                DataType: String
+                Value: "PerformChangePassword"
+              - Name: InputArguments
+                Id: g=8dd393ffe388d444345730dc91572c2e
+                Type: BaseObjectType
+                Children:
+                - Name: oldPassword
+                  Id: g=e4d81c893bc9afe08ab4623b01a2c914
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Children:
+                  - Name: DynamicLink
+                    Id: g=0b9eabe62b2614f2368a509203f2771d
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../OldPassword/Text"
+                - Name: newPassword
+                  Id: g=c03c6f97d9ea12a122a81283dd1dfdeb
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Children:
+                  - Name: DynamicLink
+                    Id: g=42c6ae39209c4d2ac3cf864d8da04b3f
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../NewPassword/Text"
+                - Name: confirmPassword
+                  Id: g=2114a8437451282862fcc4ef83293f7d
+                  Type: BaseDataVariableType
+                  DataType: String
+                  Children:
+                  - Name: DynamicLink
+                    Id: g=88ea1a3c8460a8a852094bbb1b6205ac
+                    Type: DynamicLink
+                    DataType: NodePath
+                    Value: "../../../../../../ConfirmPassword/Text"
+          - Name: EventArguments
+            Id: g=a58d95d2a0b047bf7d0dab84b7298a87
+            Type: MouseClickEvent
+            Children:
+            - Name: EventId
+              Id: g=804e1bc0204b4bf8ef8d7b58a2fc5264
+              Type: PropertyType
+              DataType: ByteString
+            - Name: EventType
+              Id: g=fd966715f14785ee965e710fc6e8924d
+              Type: PropertyType
+              DataType: NodeId
+            - Name: SourceNode
+              Id: g=465fdf01408b4b06827ca5b116e3ee2c
+              Type: PropertyType
+              DataType: NodeId
+            - Name: SourceName
+              Id: g=1376395faa102245f6d191b47fc8a7a8
+              Type: PropertyType
+              DataType: String
+            - Name: Time
+              Id: g=e22f5061f3ad63e57e6ad976492ca8ae
+              Type: PropertyType
+              DataType: UtcTime
+            - Name: ReceiveTime
+              Id: g=e032ea8857d309551af2011e59fbe7a3
+              Type: PropertyType
+              DataType: UtcTime
+            - Name: Message
+              Id: g=31a9b7677f72c1d1104ef0aae586e83a
+              Type: PropertyType
+              DataType: LocalizedText
+            - Name: Severity
+              Id: g=d5f150ea703dce546a2a43e7584e5b52
+              Type: PropertyType
+              DataType: UInt16
+      - Name: ChangePasswordFormOutputMessage
+        Id: g=0d9bb6c07802d430a8c1c26265d3ca01
+        Type: Label
+        Children:
+        - Name: Text
+          Id: g=89cce810c1d43c18d8b81369c24f4a24
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+          Children:
+          - Name: DynamicLink
+            Id: g=2e2d98a5e6ac497d35d04ca0b7e10f2f
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../Message"
+        - Name: LoginChangePasswordFormOutputMessageLogic
+          Id: g=ed4c7e872efa03ebd1ed0a6238385fb0
+          Type: NetLogic
+          Children:
+          - Class: Method
+            Name: SetOutputMessage
+            Id: g=58ff5c2eefe48003f1aca7cfdd40ef20
+            Children:
+            - Name: InputArguments
+              Id: g=f932d0bf0f310add2ae941b9b85806e4
+              Type: BaseVariableType
+              DataType: Argument
+              ReferenceType: HasProperty
+              ValueRank: OneDimension
+              ArrayDimensions: [0]
+              Value: [{"TypeId":{"Id":296},"Body":{"Name":"resultCode","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+          - Class: Reference
+            Target: g=61c1ad42e8d16a636a06cb519c56c6e2
+            Direction: Forward
+        - Name: Message
+          Id: g=68fa169c5293ff8898f7d735d0a1bfc8
+          Type: BaseDataVariableType
+          DataType: String
+          Children:
+          - Name: KeyValueConverter1
+            Id: g=7226b2ed16ae911f46aa44aca74acfb8
+            Type: ValueMapConverter
+            Children:
+            - Name: Source
+              Id: g=f6ba813da316a7eb689406dad65d476b
+              Type: BaseDataVariableType
+              DataType: BaseDataType
+              ReferenceType: HasSource
+              Children:
+              - Name: DynamicLink
+                Id: g=18a4064799743f76e16f25d17a817f70
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../ChangePasswordResultCode"
+        - Name: ChangePasswordResultCode
+          Id: g=de89afc0c0a40acf0cf8e47a83c6ab3e
+          Type: BaseDataVariableType
+          DataType: Int32
+      - Name: TopMargin
+        Id: g=b18ad9e81833d880c0af83b87ff7004c
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 40.0
+      - Name: Height
+        Id: g=bfaeb280bc97514595b04b3ada67a4b3
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 260.0
+  - Name: UserWithExpiredPassword
+    Id: g=2f3b6810d1c15ed2e727aba032dd627f
+    Type: Alias
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=d8e61b30be74c4b0a2c7bfbb9886edec
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+- Name: LoginChangePasswordForm
+  Id: g=fc0d46c3cf6fc6f7faace8fa13bde2b5
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=7ef2e7bf301e351dab55004f7f653dad
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Height
+    Id: g=a11c8a1d75427744a50a4744ee9dee92
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Label1
+    Id: g=7956195f9172dc5ccedd62083aa7e427
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=d5f39f78617dcef6a295d58b26b7e8cb
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"Old password"}
+    - Name: LeftMargin
+      Id: g=c25aa205c63e45ec81402ab4d0d5e6ee
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 5.0
+    - Name: TopMargin
+      Id: g=1d5eb3109d694d638335c341d59a460a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: Width
+      Id: g=70d63f475d36031f1b241a3d3d4ecbbc
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 145.0
+  - Name: OldPassword
+    Id: g=c821946d26c9d7cff66cc1f64ff3b516
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=7e920201a88219e0b6ef257a178b3fc4
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Width
+      Id: g=6b12ef27f7c9e42e475477712f42f65d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 135.0
+    - Name: TopMargin
+      Id: g=770debaa8d86bd2c06a1f2a521e0bc66
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 5.0
+    - Name: LeftMargin
+      Id: g=885dd99061d3c45ec7e15a00e00607c9
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 150.0
+    - Name: PlaceholderText
+      Id: g=20e9049d56b188d3e95434bd7698e319
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"Old password"}
+    - Name: ContentType
+      Id: g=6d529f1de011510f5d69efe60d2810a4
+      Type: BaseVariableType
+      DataType: InputTypeEnum
+      ModellingRule: Optional
+      Value: 1
+    - Name: ValueChangeBehaviour
+      Id: g=1cc5b9978b5b28644a7120d9d37e2c2b
+      Type: BaseDataVariableType
+      DataType: ValueChangeBehaviour
+      ModellingRule: Optional
+      Value: 1
+  - Name: Label2
+    Id: g=463f2a31e3f4599beb5c6eea9a027df0
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=18e957d9c15d1f729a6070706ab8fd4c
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"New password"}
+    - Name: LeftMargin
+      Id: g=6216e098eadcdf9c4fa9466e9a7cafb5
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 5.0
+    - Name: TopMargin
+      Id: g=ffae91a44d0ba5147fa60f6e257a7e17
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 56.0
+    - Name: Width
+      Id: g=5c238ab980796387011e8f6bc9c6bd7e
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 145.0
+  - Name: NewPassword
+    Id: g=ff52f0080058489837fc544c6a593296
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=428938e5e9213a02af566f9ae96ba822
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Width
+      Id: g=7ab2021fe87e2a56f9ad4d000c3fa3c1
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 135.0
+    - Name: TopMargin
+      Id: g=430500f856cf5c60b5ab8afb353b9135
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 51.0
+    - Name: LeftMargin
+      Id: g=16e60de9b64e62de181f5cf92852609f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 150.0
+    - Name: PlaceholderText
+      Id: g=fe24dc5f5455c0aee875c534bdc1cc40
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"New password"}
+    - Name: ContentType
+      Id: g=ef762975503e53f53982ad1ab961cc66
+      Type: BaseVariableType
+      DataType: InputTypeEnum
+      ModellingRule: Optional
+      Value: 1
+    - Name: ValueChangeBehaviour
+      Id: g=6c828916b3a9a91c4b0a765032dd607d
+      Type: BaseDataVariableType
+      DataType: ValueChangeBehaviour
+      ModellingRule: Optional
+      Value: 1
+  - Name: Label3
+    Id: g=7b0fafe5a402339fe83678d191c90b17
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=e4b68af44cb9443d4fd19c6b29b7421e
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"Confirm password"}
+    - Name: LeftMargin
+      Id: g=a35b6206e947488605c743ea758886ef
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 5.0
+    - Name: TopMargin
+      Id: g=2fd54a57fe2870a44c3f3e6aa7294e34
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 103.0
+    - Name: Width
+      Id: g=6fbf3f34b6d053c8121a55984b316fd2
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 145.0
+  - Name: ConfirmPassword
+    Id: g=410d4393e817a90c84ba84df91ed6be6
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=ccd206d6a75d2bef58bc9d15f3084c6a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: Width
+      Id: g=84973d605409129c8943e89693d2b569
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 135.0
+    - Name: TopMargin
+      Id: g=7f8dc63ff73250bad69ffe87ee31c2fd
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 98.0
+    - Name: LeftMargin
+      Id: g=bf2276b8693e81cb894070c08f0559eb
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 150.0
+    - Name: PlaceholderText
+      Id: g=10bcc002cf2e234b78ddc9aa93d86b02
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"Confirm password"}
+    - Name: ContentType
+      Id: g=28d04ad49bf076e3511c72979fc0f57f
+      Type: BaseVariableType
+      DataType: InputTypeEnum
+      ModellingRule: Optional
+      Value: 1
+    - Name: ValueChangeBehaviour
+      Id: g=9f4f6d3f3c3489ed6ff59554787fa693
+      Type: BaseDataVariableType
+      DataType: ValueChangeBehaviour
+      ModellingRule: Optional
+      Value: 1
+  - Name: ChangePasswordButton
+    Id: g=5a6a6a7cc35d335505e611a5f3315ecb
+    Type: Button
+    Children:
+    - Name: Text
+      Id: g=b2c57a37a558191ab7d0f1ed70b1d60a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"NamespaceIndex":7,"TextId":"Change password"}
+    - Name: TopMargin
+      Id: g=c7bd0c3cad37e160a3e91205cfe40a8c
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 155.0
+    - Name: HorizontalAlignment
+      Id: g=66ce93d76b1956ef7d89d38854122004
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: Appearance
+      Id: g=b75355aa4010796df584d0e1a5257370
+      Type: BaseVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "accent"
+    - Name: LoginChangePasswordButtonLogic
+      Id: g=b1f0245b815162779073b6fa758f9cfa
+      Type: NetLogic
+      Children:
+      - Class: Method
+        Name: PerformChangePassword
+        Id: g=f1305c0ed1577b7b4e4d535c1be4762a
+        Children:
+        - Name: ns=0;InputArguments
+          Id: g=55f54947b1a89753b9106830069bcb17
+          Type: BaseVariableType
+          DataType: Argument
+          ReferenceType: HasProperty
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [{"TypeId":{"Id":296},"Body":{"Name":"oldPassword","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"newPassword","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":296},"Body":{"Name":"confirmPassword","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: MouseClickEventHandler1
+      Id: g=bfce456cdd4177fb4ad5f957753e8a70
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=b1a419557230b07ca4517c2c1a6353fe
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=daac065a7ddf0fd3d6d204a6686586de
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=5b85b06d3fb1f46c0082b8794efba7f3
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=26ebbbadf169e3d2007681171b17a800
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=b7af565e5b87f8e45d4c28c9b4456c0e
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=82ecdff583bc7993359d2174f3a32c70
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "../../../../LoginChangePasswordButtonLogic@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=15df205e295dd598b15aaacf08e56638
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=462cf30d6794fad83b5c286bb94eaec5
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "PerformChangePassword"
+          - Name: InputArguments
+            Id: g=2168c26e41baa9ce5db807a02d12d8f4
+            Type: BaseObjectType
+            Children:
+            - Name: oldPassword
+              Id: g=59927bc59d36fdbd05fe94c603eb663c
+              Type: BaseDataVariableType
+              DataType: String
+              Children:
+              - Name: DynamicLink
+                Id: g=6542d365cb8d57848a4a8b630ce5ae52
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../OldPassword/Text"
+                Children:
+                - Name: Mode
+                  Id: g=bdf937a535e4876edb333d189efc04e2
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: newPassword
+              Id: g=7bef9245a01bfd93ccc72f14370d13fa
+              Type: BaseDataVariableType
+              DataType: String
+              Children:
+              - Name: DynamicLink
+                Id: g=7f8244d3b59555349cceee2491029031
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../NewPassword/Text"
+                Children:
+                - Name: Mode
+                  Id: g=845691f732d576da78f1db9201762f1b
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: confirmPassword
+              Id: g=4dd9e611bb04f290f61803dfd9a582e0
+              Type: BaseDataVariableType
+              DataType: String
+              Children:
+              - Name: DynamicLink
+                Id: g=9f3811e8e3bdde78deb699c89a0f7047
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "../../../../../../ConfirmPassword/Text"
+                Children:
+                - Name: Mode
+                  Id: g=9b73a1caef34c9af3eef19d300c2f3ea
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+          - Name: OutputArguments
+            Id: g=2f91b33d8e82c22d714871d491a8f499
+            Type: BaseObjectType
+            Children:
+            - Name: resultCode
+              Id: g=31a3a109a5ed0bc9a551cb5c72b0fdfa
+              Type: BaseDataVariableType
+              DataType: Int32
+      - Name: EventArguments
+        Id: g=835ebc337e11406f4f36c87be769553a
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=1632237ef6267aaa572714279c44ae24
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=6fa7b7a784d02f3f5e16b9e51979e6c9
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=70ce85b7b2ad1859b6a12217ae578997
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=78a01491cb0638d188c2b1256af76a18
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=4e23fb80d601630dcf36d507a48501b3
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=88acda320b380218f3500478b591d2a1
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=3f1c509837e33d4894e8f9e60102fe03
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=cf43f1cad6cba9d3081c3f14004517d2
+          Type: PropertyType
+          DataType: UInt16
+  - Name: ChangePasswordFormOutputMessage
+    Id: g=cfdb2be3fb96fecb4fb5078a4f318b60
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=6789ae638825eda922aae32cbfb00ba1
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Children:
+      - Name: DynamicLink
+        Id: g=e75568dd9ba3867284f58f0084a51834
+        Type: DynamicLink
+        DataType: NodePath
+        Value: "../Message"
+    - Name: TopMargin
+      Id: g=93e2c25df9ae287611d2bcc534ed3369
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 210.0
+    - Name: LoginChangePasswordFormOutputMessageLogic
+      Id: g=4b6141fe4ed8d1f00215a9d2a6fb093b
+      Type: NetLogic
+      Children:
+      - Class: Method
+        Name: SetOutputMessage
+        Id: g=61c1ad42e8d16a636a06cb519c56c6e2
+        Children:
+        - Name: ns=0;InputArguments
+          Id: g=e4ea6f895c418bad4290e0eebf141427
+          Type: BaseVariableType
+          DataType: Argument
+          ReferenceType: HasProperty
+          ValueRank: OneDimension
+          ArrayDimensions: [0]
+          Value: [{"TypeId":{"Id":296},"Body":{"Name":"resultCode","DataType":{"Id":6},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+    - Name: Message
+      Id: g=568e2a4c7b382b3e667e22d762dea05b
+      Type: BaseDataVariableType
+      DataType: String
+      Children:
+      - Name: KeyValueConverter1
+        Id: g=dacdc163a1cd2dc1fb306c88fc1be071
+        Type: ValueMapConverter
+        Children:
+        - Name: Source
+          Id: g=d86ff0c500d8d979c90e44d781cb1ae2
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=cc89609fa4ce6292f33336776e6d0770
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../ChangePasswordResultCode"
+        - Name: ns=2;Pairs
+          Id: g=637d39234d22c95b5247f7bd6f5d8165
+          Type: BaseObjectType
+          ModellingRule: None
+          Children:
+          - Name: Pair
+            Id: g=56d71315183023e47e96b2d7c476bc3e
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=d7f8701f4aed96b9d976bcc4c695d0b9
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+            - Name: Value
+              Id: g=8e029fac690d9dc2a493cce9ec897ec6
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormSuccessMessage"}
+          - Name: Pair1
+            Id: g=284730e592f791d0b6ef5c90e0eba919
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=39bc0e8f71d0e4ec95f311e654c06ad9
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 1
+            - Name: Value
+              Id: g=9bf3110f6a9aacdadaa7fac62bd99dd0
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormWrongOldPasswordMessage"}
+          - Name: Pair2
+            Id: g=4c32b9a82c1f70ecafffca154e32df15
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=22834be63b2a68a66725678a81efb89a
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 2
+            - Name: Value
+              Id: g=35acfbbf43f3aa8975156c045b672dd9
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormPasswordAlreadyUsedMessage"}
+          - Name: Pair3
+            Id: g=9e4b0c450c2648d19deebef4c9c6e95b
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=e4ce550acfc205354f552a8bd832ef73
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 3
+            - Name: Value
+              Id: g=88f7457e1498f908149055ef09c48552
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormPasswordChangedTooRecentlyMessage"}
+          - Name: Pair4
+            Id: g=26a4c8786945a4f4cdef4334a7b9a813
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=448129e1efbe9df4e99bb8375ebf09db
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 4
+            - Name: Value
+              Id: g=e6bba6fb0963f48a804557d92c156f5a
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormPasswordTooShortMessage"}
+          - Name: Pair5
+            Id: g=986b8d071f480d417d46e0e4d367ed1a
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=af18a6a5379bba18eb9b5184aef1ef07
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 5
+            - Name: Value
+              Id: g=33855690ab8f099ddd311d071d2f36af
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormUserNotFoundMessage"}
+          - Name: Pair6
+            Id: g=92b6298a01025f3bbfdab61bd51d9ca3
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=ea5c4765b7439afc79611e7697b27f8e
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 6
+            - Name: Value
+              Id: g=01b264d00f0801cbf3912e55d0fee4cb
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormUnsupportedOperationMessage"}
+          - Name: Pair7
+            Id: g=bb5c8853ba96803517390287860eaab7
+            Type: ValueMapPair
+            ModellingRule: None
+            Children:
+            - Name: Key
+              Id: g=cda96b245e8c1587d3eb241d7e74edff
+              Type: BaseDataVariableType
+              DataType: UInt32
+              ModellingRule: None
+              Value: 7
+            - Name: Value
+              Id: g=2a83e7dd4a640f314053d6f3e88a2c61
+              Type: BaseDataVariableType
+              DataType: LocalizedText
+              ModellingRule: None
+              Value: {"NamespaceIndex":7,"TextId":"ChangePasswordFormPasswordMismatchMessage"}
+    - Name: HorizontalAlignment
+      Id: g=11821b8e097e92e124cc52082bcf2c98
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: ChangePasswordResultCode
+      Id: g=ea71765138c8374107bc0eb07f040123
+      Type: BaseDataVariableType
+      DataType: Int32
+- Name: Logout
+  Id: g=2eebfd3def044e747aa57952fc13c70d
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=dbeef47d829776f8b01a08b3d4990987
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Height
+    Id: g=bc54f0d62586cd1076f4896457464f1e
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: VerticalLayout
+    Id: g=0b45d126eaf306975c0e57b29c0e0693
+    Type: ColumnLayout
+    Children:
+    - Name: Width
+      Id: g=2c286eb2cd64c926d585f8de3cbcda02
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=07b61f5deb8207819cf571947c5cb603
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: CurrentUserText
+      Id: g=28d98398be7e9ae3e9079d4effb11e46
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=b0bb1e02e3b0ff304856445dce2637e0
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":7,"TextId":"Current User:"}
+      - Name: HorizontalAlignment
+        Id: g=560c14239313f396a38b14bf7aac7817
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=1683ea31cc04bc72e8c317075ef010f5
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 150.0
+      - Name: TextHorizontalAlignment
+        Id: g=e18fb32ce5c2be3cf920161cdff94c04
+        Type: BaseVariableType
+        DataType: TextHorizontalAlignment
+        ModellingRule: Optional
+        Value: 1
+    - Name: CurrentUserName
+      Id: g=c40ee129835febcd0248852c785894a6
+      Type: Label
+      Children:
+      - Name: Text
+        Id: g=bba2fb00e6c21ebcb6e285828820673d
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        Children:
+        - Name: DynamicLink
+          Id: g=b5147e2b01882fcab4b67bd7a9cb9f34
+          Type: DynamicLink
+          DataType: NodePath
+          Value: "{Session}/User@BrowseName"
+      - Name: HorizontalAlignment
+        Id: g=681d29e4856cc236cdae72038d8a5962
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Width
+        Id: g=879c168a8ee9ea200c9999183301a96b
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 150.0
+      - Name: TextHorizontalAlignment
+        Id: g=94f90d1079cd780555a71f28f25d1053
+        Type: BaseVariableType
+        DataType: TextHorizontalAlignment
+        ModellingRule: Optional
+        Value: 1
+    - Name: LogoutButton
+      Id: g=1e143fc98c44ea9af06764689bdbd569
+      Type: Button
+      Children:
+      - Name: Text
+        Id: g=81a19950fc41406b8c1f8d8b55452f41
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"NamespaceIndex":7,"TextId":"Logout"}
+      - Name: HorizontalAlignment
+        Id: g=bd5f02ac6722e25ff5b1731985065e7f
+        Type: BaseVariableType
+        DataType: HorizontalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: VerticalAlignment
+        Id: g=6c229609b094832bf87b2244cfebb499
+        Type: BaseVariableType
+        DataType: VerticalAlignment
+        ModellingRule: Optional
+        Value: 2
+      - Name: Appearance
+        Id: g=77187550afa2d902597a41ec0a9aa6eb
+        Type: BaseVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "accent"
+      - Name: MouseClickEventHandler1
+        Id: g=cc9c810b3512031af2322904c7e7eb90
+        Type: EventHandler
+        Children:
+        - Name: ListenEventType
+          Id: g=44e6740e0c0f9d25e3f30d155b07ef8e
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+        - Name: MethodsToCall
+          Id: g=fd58e1bb9f7d0ad86e2abd8a54dbbfd8
+          Type: BaseObjectType
+          Children:
+          - Name: MethodContainer1
+            Id: g=9ed50bb7029e8e34fd94a102bad83a85
+            Type: BaseObjectType
+            Children:
+            - Name: ns=2;ObjectPointer
+              Id: g=78a0df74035e5f6351dcc19cdee51d09
+              Type: NodePointer
+              DataType: NodeId
+              Children:
+              - Name: Kind
+                Id: g=fa750e8e3ed0ebb4a27fd68ad141e4a8
+                Type: PropertyType
+                DataType: NodeId
+                Value: "/Types/ObjectTypes/BaseObjectType"
+              - Name: DynamicLink
+                Id: g=582cbaabc095701caf1edcb16df16118
+                Type: DynamicLink
+                DataType: NodePath
+                Value: "{Session}@NodeId"
+                Children:
+                - Name: Mode
+                  Id: g=a175a47090bcfea925252b5305eac3d0
+                  Type: BaseVariableType
+                  DataType: DynamicLinkMode
+                  ModellingRule: Optional
+                  Value: 2
+            - Name: ns=2;Method
+              Id: g=4f5965ff5cd739f1fc303756626b1b0d
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Logout"
+        - Name: EventArguments
+          Id: g=a7747752d562b4eda53cb58789167d30
+          Type: MouseClickEvent
+          Children:
+          - Name: EventId
+            Id: g=0e102d0e13317cd74acf556c58f512eb
+            Type: PropertyType
+            DataType: ByteString
+          - Name: EventType
+            Id: g=04d721162a7166b311796877a5a94c34
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceNode
+            Id: g=c085cc786bf70e80db6db4487ebb8f32
+            Type: PropertyType
+            DataType: NodeId
+          - Name: SourceName
+            Id: g=976b6c4663b53fba121996a45a8b20b5
+            Type: PropertyType
+            DataType: String
+          - Name: Time
+            Id: g=fbae9455fd306727bf378b939ebeeb9d
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: ReceiveTime
+            Id: g=2312b4350eed1540059551ba343bc951
+            Type: PropertyType
+            DataType: UtcTime
+          - Name: Message
+            Id: g=aeb1922ecf6d20bff1913693d0d9c145
+            Type: PropertyType
+            DataType: LocalizedText
+          - Name: Severity
+            Id: g=e46abf1f8de4162a078d0b6257ee8088
+            Type: PropertyType
+            DataType: UInt16
+    - Name: HorizontalAlignment
+      Id: g=6bc8d77dc9eecbad334bd08f232344f8
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: VerticalAlignment
+      Id: g=d515429a2efb4618b00110edd358df05
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: VerticalGap
+      Id: g=0c3d6775ff14830b115e873d1fd3fbc1
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: HorizontalAlignment
+    Id: g=35b792f7a45cdd499c644e850de02a84
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=fcefac45a46362279a1a3d0fd0e0bc77
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+- Name: OAuth2Login
+  Id: g=68099af806a871bc69c6e167f51f9755
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=7ca6b3d400ac15994df6513a8bf1b35a
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 640.0
+  - Name: Height
+    Id: g=6a505f3122759f9806a975f5df61b3ae
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 760.0
+  - Name: OAuth2LoginPanelLoader
+    Id: g=d8a88e655e5c4ecb1c32913d115c7ec5
+    Type: PanelLoader
+    Children:
+    - Name: Panel
+      Id: g=77b10ac58974f515ec577f807604fa3e
+      Type: NodePointer
+      DataType: NodeId
+      Children:
+      - Name: Kind
+        Id: g=bea01fb14c110a84cd2aefc1a4a8d19e
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: ConditionalConverter1
+        Id: g=adb69ff422bd9a183b663115e33fb87f
+        Type: ConditionalConverter
+        Children:
+        - Name: Condition
+          Id: g=6ec878e1712ff58e63964c024456139d
+          Type: BaseDataVariableType
+          DataType: Boolean
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=8ec1792c3f4abbea2e8cfd3252e0b195
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{Session}/IsNative"
+        - Name: TrueValue
+          Id: g=34bc76049a560121d386a63a657f0a5e
+          Type: BaseDataVariableType
+          DataType: NodeId
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/LoginForm/LoginFormComponents/OAuth2LoginForNativeUI"
+        - Name: FalseValue
+          Id: g=3bf809419598887acfeb746567ab50ca
+          Type: BaseDataVariableType
+          DataType: NodeId
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/LoginForm/LoginFormComponents/OAuth2LoginForWebUI"
+    - Name: CurrentPanel
+      Id: g=129147a92e28d3f819502ed1d9a2eaf9
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=47b435f71c14e233dee7269b355b6d2b
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Class: Reference
+      Target: ns=3;i=478
+      Direction: Forward
+    - Name: Width
+      Id: g=bc76c1cc20641d9c088d2343b8dd731c
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=a96e4e734e1f96fe00cd439ab93bc132
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: HorizontalAlignment
+      Id: g=c057e0d62c69785a4bfa3111509eeb0f
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=ab54c6505576ade9fefb331cd9f41296
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+  - Name: HorizontalAlignment
+    Id: g=2e2d92a435efa1e5cb33809390addefd
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=9167181f6f4493dabe1a80c538db340a
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: OAuth2ResultHelper
+    Id: g=5d88e3251b126739c2f43c6b11b8b1d0
+    Type: NetLogic
+- Name: OAuth2LoginForNativeUI
+  Id: g=950a284ccf55549b69a7708201d2d984
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=a973cd4f2bdc43b705bde18df0b10d5f
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Height
+    Id: g=9b1f20e8c2273876945ef22b017e0a2b
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: StatusLabel
+    Id: g=14bb1e12d7a6bc8382893c5f1d5eaf75
+    Type: Label
+    Children:
+    - Name: Text
+      Id: g=24d1a80c5bba29cf3eab3ba99560ee3a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"LocaleId":"en-US","Text":"Loading ..."}
+    - Name: Width
+      Id: g=0dacb1d8313918b31f27a9efff8dcdc0
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=33089bf6a7340bcb05e96888eee8d091
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 40.0
+    - Name: Visible
+      Id: g=47fb908d7c3ba4cd2909a9071d466f94
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=9794c616f18444f4a2694c7bdfbe2260
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=36a8172c67a6b9727d4b24899934e1fb
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: TextHorizontalAlignment
+      Id: g=9962fde01c7a644efab0e74fc5c8a6e7
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+      Value: 1
+    - Name: TextVerticalAlignment
+      Id: g=75cfc4bc2a1241aba6a5f5faf28e09d1
+      Type: BaseVariableType
+      DataType: TextVerticalAlignment
+      ModellingRule: Optional
+      Value: 1
+    - Name: FontSize
+      Id: g=425ca78bb396b52442aad6657fb378c8
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 18.0
+  - Name: LoginWebBrowser
+    Id: g=15b4fb041fa379ff0ba76a3a2d9a0e7f
+    Type: WebBrowser
+    Children:
+    - Name: URL
+      Id: g=7300bd33a1fcb99e5715846a12059d52
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+    - Class: Reference
+      Target: ns=3;i=354
+      Direction: Forward
+    - Class: Reference
+      Target: ns=3;i=356
+      Direction: Forward
+    - Class: Reference
+      Target: ns=3;i=358
+      Direction: Forward
+    - Name: Width
+      Id: g=1a661cde6f7c03963931236e2f3ae8a5
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=4a5818057c587a7cd3463d94e598d69f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: HorizontalAlignment
+      Id: g=81e94581194da95dfaa7a6739c3b81b0
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=f7383974c0cbe39f3bb37d20cc67882e
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: IncognitoMode
+      Id: g=6677f8f2adc4b153296fb78b2957a668
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: LoginWebBrowserLogic
+      Id: g=da2b57473434682ffd97de501ed1055a
+      Type: NetLogic
+    - Name: URLChanged
+      Id: g=d2850f53e6f875beb79fac5559ed46a5
+      Type: VariableChangedEventDispatcher
+      Children:
+      - Name: VariableNodePath
+        Id: g=dd66eeaae0690e42f974a4f6264a0fc6
+        Type: BaseVariableType
+        DataType: NodePath
+        Value: "../URL"
+  - Name: HorizontalAlignment
+    Id: g=67d39faa2b34553a7b082db15d492195
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=d924dd74f5a18d4c8f1376f016f7eceb
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+- Name: OAuth2LoginForWebUI
+  Id: g=b92a780fbeb64d806cb013e8de03b583
+  Supertype: Panel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Width
+    Id: g=031bf7fc255c1f9486440d17694ca2f3
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: Height
+    Id: g=289d07db9fce58c0a7624d307ca496f8
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 300.0
+  - Name: OpenLoginPageButton
+    Id: g=5ba36b6d2c54a4ec92c78be5b63e4e0f
+    Type: Button
+    Children:
+    - Name: Text
+      Id: g=249b9b1bc93a59c67d3fb2eab036736b
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      ModellingRule: Optional
+      Value: {"LocaleId":"en-US","Text":"Open Login Page"}
+    - Name: HorizontalAlignment
+      Id: g=ff35f81c03020e6c0a01b6d7ca1a4ec6
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: VerticalAlignment
+      Id: g=fb4cfe7ad138da98a9cff7f309473df9
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: Appearance
+      Id: g=f218348f6c6adfef7560a7d2d6032c1e
+      Type: BaseVariableType
+      DataType: String
+      ModellingRule: Optional
+      Value: "accent"
+    - Name: MouseClickEventHandler1
+      Id: g=a3e944a9e754107aa94d1ca2a507dfff
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=e6f010c2ccaec3c5c830ac788d5ba939
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=eba08374dc36b55bd300bc16d1dc6d1e
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=8099f83dcc22d17cc0496b51cc51e85b
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=9516e608e280b902cb826ce2c2b4eef5
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=74c29c84c8153069ad718f3272fa670e
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=8ae984cfdd0041c90722abf9de722fb6
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{Session}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=dc12a77354378f35723779536dd5e928
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=a8fb7674ca72469793d7da7a88d4efc6
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "Logout"
+      - Name: EventArguments
+        Id: g=62964839c49b49bf80bd62c321e4b833
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=20adbf370accfd62afa891adac0dd5ec
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=785d1a0b73a66436d1f42fa720c5f8ba
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=9f02d11b85ffec7f05c71098b80ebfc3
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=0d284f4146b83157869aac564d879c20
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=00366a342112140f154a17fd1648c086
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=9258d1a86b4c366c2adacd7fdbad11e4
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=06d0f3b1dda232551fa211525125618d
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=32799412245295d3848cf64b1b363c9f
+          Type: PropertyType
+          DataType: UInt16
+    - Name: Width
+      Id: g=e28b75a87b3fa16d4ff0fb42dc7126c8
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 141.0
+    - Name: RightMargin
+      Id: g=8ec830aa2ac78ee06836d4b56639422f
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: BottomMargin
+      Id: g=29ac3949708a63a248d3461b730e4137
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: OpenLoginPageButtonLogic
+      Id: g=a1f504f4e655143a31c61f8cb2c910bc
+      Type: NetLogic
+  - Name: HorizontalAlignment
+    Id: g=a19f10a59a1a6c98f1e7ac6a022ea7d2
+    Type: BaseVariableType
+    DataType: HorizontalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: VerticalAlignment
+    Id: g=4b497cabee6aaf0e2d176c4ad345873e
+    Type: BaseVariableType
+    DataType: VerticalAlignment
+    ModellingRule: Optional
+    Value: 3
+  - Name: StatusLabel
+    Id: g=7156182bda619520d1a59ec09e4941e5
+    Type: Label
+    Children:
+    - Name: Height
+      Id: g=04305210eb6ebeac5bf002c7a910c329
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: Visible
+      Id: g=6e982dec3b8fa28d824ec0e09b8f47ee
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+      Value: true
+    - Name: TextHorizontalAlignment
+      Id: g=8b71d5b9785922f5f8f3d554165e678a
+      Type: BaseVariableType
+      DataType: TextHorizontalAlignment
+      ModellingRule: Optional
+      Value: 1
+    - Name: TextVerticalAlignment
+      Id: g=2c07f8448ca10cc8d9dc62c965138ab3
+      Type: BaseVariableType
+      DataType: TextVerticalAlignment
+      ModellingRule: Optional
+      Value: 1
+    - Name: FontSize
+      Id: g=4acc0f8e63276151238205af4b568744
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 18.0
+    - Name: LeftMargin
+      Id: g=8ef951c5055ad8d6fb6ba5d3753f5fd4
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=04eb3f49eee5698738782398461947d8
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 80.0
+    - Name: Width
+      Id: g=b0e80f54c3ea72c98185f469fdbad06b
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 260.0
+    - Name: HorizontalAlignment
+      Id: g=ee6cded77d243faee894179b6c5568f6
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: VerticalAlignment
+      Id: g=ff9dc996bb3a710ade76c892db7a6583
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 2
+    - Name: RightMargin
+      Id: g=894e234466414efe8af84ab7ff0f4067
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: BottomMargin
+      Id: g=8d7cf0b9f0656cedbb0e4999d136a454
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional

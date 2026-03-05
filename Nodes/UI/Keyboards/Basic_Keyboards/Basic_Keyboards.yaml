@@ -1,0 +1,2832 @@
+Name: Basic Keyboards
+Id: g=a4ecda0f59b51423f25e113c332513c8
+Type: FolderType
+Children:
+- Name: AlphaNumeric
+  Id: g=564dbd25f6cd04dee15fac856be51ca8
+  Supertype: VirtualKeyboardPanel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Control
+    Id: g=1958337b0e69a2ae6de28a01b180cae0
+    Type: Alias
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=4317ecfe90c2628815838b15c76c3b90
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+  - Name: Text
+    Id: g=7cd0032662b905df517aa4f2ee762646
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: PreeditText
+    Id: g=49db6c9c0d868e64b989c68b7a0dbf9d
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: ShiftActive
+    Id: g=9d8141bfa4a4e269bd79dfcfd34a9f5d
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: Width
+    Id: g=8cd650293503f3d0b977c74e5d9b05bb
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 630.0
+  - Name: Height
+    Id: g=6ce764e900a4a9ea9356a825d4d6ec7f
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 230.0
+  - Name: Locales
+    Id: g=4cbb4f14e8a4e5b8ae061ec2cc1d025c
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: Background
+    Id: g=dfe34a6dcd7e9c25dea6179de6a130e2
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=91b4095db09251c5ff5eaf21f65fe730
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=fa12f1de2b5726967fe5f55a1e8886a7
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: HorizontalAlignment
+      Id: g=92aaebffb63e838ca05adf2468b79835
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=4a2361f8165fce2891656d45da118364
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: BorderColor
+      Id: g=6776b8b6943864f3367be3de12346b34
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#d3d3d3"
+    - Name: FillColor
+      Id: g=c92f6d87c22c54955f5186148c4ef284
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#f4f4f4"
+    - Name: CornerRadius
+      Id: g=f547eb42478c1ca9bc45f5a897c36fed
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: KeyboardLoader
+    Id: g=db271c80e9b335ff15fe63bca5685583
+    Type: PanelLoader
+    Children:
+    - Name: Panel
+      Id: g=120e9549860872be3c685d14f62d2bb5
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters"
+      Children:
+      - Name: Kind
+        Id: g=48588d51914e0da85f88a7e3ef2a3fe6
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+    - Name: CurrentPanel
+      Id: g=33c1843aafe7c94b5f8b91c6f467629e
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=4a756937655ba39986de62d8003fa781
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Class: Reference
+      Target: ns=3;i=478
+      Direction: Forward
+    - Name: HorizontalAlignment
+      Id: g=18b23cd438af19288418c277fada5579
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=a5c1e43f1c295247769c24b6f7bbda68
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+  - Name: SymbolsPage2
+    Id: g=288ea735e0f1ec010b8aef8960f6a881
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=99d20453262925b9e84512d7790a4a8d
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=865f4878f966e951b4e1e405c4c8f8b7
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=a9448efab2f978ee8369b21413b72f62
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=3ed0b8abaa9f5d912b6fcd8a620f26c4
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=8c522f146a5a0a9cddc7e6218a73347f
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=b54170a78f598426ed5efa1a70c9e62d
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=e659ded7efb90b23c7cb038c8eaaa121
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1@BrowseName"
+    - Name: Text
+      Id: g=2bc1707e42063e8c941af8993580d82b
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"1/2"}
+    - Name: LeftMargin
+      Id: g=216d91c7573b24ee4aa0fee8f1faa556
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=9d8d31f0a31bfc524f49e53388167d59
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 120.0
+    - Name: MouseClickEventHandler1
+      Id: g=ee17fcec8e718dd6933519469ceffe56
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=c17db809b10dc8a8707edd4865d98f2d
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=df0048137d842603c54e01ac44ee23f0
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=893c8e338dd75efa735c5929031a0e31
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=ce4788e12c90a5e1a2956cbd92e63da3
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=f7768237a59ce47e5a40d9b6da03b8ed
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=36d2520481363d215dff2722c546ce37
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=33b0d2911d74153778f8939b542ece48
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=7a9d70cac88d7c5b97ad250445c162d7
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=59aaecd9d105731266646e75673aa58c
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=b9dc3ae4e9eebdd694b9a4860359bcc5
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols2"
+            - Name: AliasNode
+              Id: g=02635bcc8b79ce80f8cfa0858f1df4f9
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=c46902ab291aca896730be8fc161ee5b
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=8385513fbd557c69dbe2255b2bdc92cb
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=d996301c8d6dea906afc844dd107ace2
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=a45fe3337bfc267c32c22e21431beba6
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=ca09286ae50982dd3ab26b1fbbfc556f
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=69d87e8d2ed9032970d4123aa4de9fc8
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=6579ae898e335c77fa9372b7a06d486a
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=cb3830dadf3a9789c85ca1d84fb44428
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=ff5feb50d9e6954d156b6169e2554ad9
+          Type: PropertyType
+          DataType: UInt16
+  - Name: SymbolsPage1
+    Id: g=d53a2cfdff4030c90683d04041ba8bdb
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=1d3b3034369f75c8a3b547f8369b19e1
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=4807822602c911447f7b5e1eb5bedb27
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=8cb18106034b4e779788fa572f426f9a
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=91f6ba10e2c4e20781b11b37d93dfe79
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=bfc0136fa8d1439cbcb99be6496a28b4
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=235f378ca6d14f86200c2664f601f9b5
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=22d0555ab22674a7e3f90fa555bc5ee6
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols2@BrowseName"
+    - Name: Text
+      Id: g=013b4949a92b528ee91107ab8fbb215b
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"2/2"}
+    - Name: LeftMargin
+      Id: g=d64f56fab993c3d316426a1fd439e94b
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=07a544a8d12b777a3fe6801c5b263360
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 120.0
+    - Name: MouseClickEventHandler1
+      Id: g=f63c50e6dc0a6a331aeac2989a750e50
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=4690a751d310baeea106bdc07b4422fd
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=eaca7c78997ceb40e16dc648a20df3e0
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=d7e48a56cef71a8b80b5d9a769de5015
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=c7c343056ea2cb769040f9bb2b62ec90
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=bf3da5f16a607e7feb9840b557b0ff25
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=775a3266c72188a24197481946aac1c5
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=6c8000ec05afe36438dd5731e42e2ea0
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=842ba9a784a6659ae8fff075a4944b59
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=9e5c310b4a73c2669316ff3455a272b8
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=a353a00f6dc3285d5491f2c9c1df21cd
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1"
+            - Name: AliasNode
+              Id: g=a6fec05e2b7411437f4c8a97bc0994f6
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=d47647c7525b135ccbaf1b13e01d0072
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=b05deaa6b01a6713325f6c6500c15d1f
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=b049eaef1afdb5eb1fcf2ed4acde77a4
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=e2b8e099f7701f2c42b16ac621af0ca6
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=fb43ce2261594fb7cdb1f36bc1e281db
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=34d8c1a4594f6b2f0d3b6e60b667d490
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=6632d1ddd1707b07ce813d92cdbacf7a
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=1fc3b6a0be9e715ad80525e52ddd3649
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=ff72717c862ab68ff2ab4f47a63b7759
+          Type: PropertyType
+          DataType: UInt16
+  - Name: Shift
+    Id: g=43383587b80d663a2fb22daecb604783
+    Type: BasicSymbolHorizontalButton
+    Children:
+    - Name: Symbol
+      Id: g=e3afc283d94602d6a0c87ccb68973a9e
+      Type: BaseDataVariableType
+      DataType: VirtualKeyboardKeySymbolEnum
+      ModellingRule: Optional
+      Value: 1
+    - Name: ImagePath
+      Id: g=185d4e3c47cd3460153d08210dffbe95
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+      ModellingRule: Optional
+      Value: "ns=7;%PROJECTDIR%/res/Shift_Outline_24x.svg"
+    - Name: Style
+      Id: g=88f7ec4e91c773d4949757926ae70174
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Default"
+      Children:
+      - Name: KeyValueConverter1
+        Id: g=8cad7d48bca3ad187ad3136fe59ea8e9
+        Type: ValueMapConverter
+        Children:
+        - Name: Source
+          Id: g=a7d6f78429c8d924f1b95acff2f45bdf
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=e919aa8454d6301c995c938aa104779c
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../ShiftActive"
+        - Name: ns=2;Pairs
+          Id: g=8a489e5a77e23c15b08d11dba302dbd4
+          Type: BaseObjectType
+          Children:
+          - Name: Pair
+            Id: g=4f96101c7a0d0f91add408df4d130846
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=5e52f40418d7c5760e5eb0203cdd2d17
+              Type: BaseDataVariableType
+              DataType: Boolean
+            - Name: Value
+              Id: g=e93f6ff1f7e2f0e53223eed2d65db14c
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Default"
+          - Name: Pair1
+            Id: g=904cf3c311bacc40871c738ce84c40a6
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=3c1c269f785615e92722f81d0855c14f
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+            - Name: Value
+              Id: g=574be73313f6eb5f65c0ae387552604d
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Accent"
+    - Name: Visible
+      Id: g=21c7a0179c2f781386d9f882130e6c9d
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=260d4c1a1dd1b5d473c990e83ad69f57
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=3199320f07cba84b83b456b8d737e0be
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=506ac3c9bbb5039b7b93b61f98de80b0
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=cd90df0a052671d04b94bbaf641f6054
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=791758df49e7e3430f2bb8cc57c50ec7
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=e431bfa66309f2d563c37125a072e1cd
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters@BrowseName"
+    - Name: LeftMargin
+      Id: g=f2982dcedcbf445891acef8f2993dd58
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=c2ed83c6a6d6025bfea6305787a54e65
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 120.0
+  - Name: Letters
+    Id: g=c0acd376dc64c12af4dafc64c4ab4ca9
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=6f6dda0c0d565df03da21102a762d361
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=e98691944b763583c04e34391ce83d5e
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=4d88697fceee204fbc3366f2032786a2
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}|{0}=={2}"
+        - Name: ns=2;Source0
+          Id: g=f4a1f94013016f89a0a989a703b4c5ca
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=1b788b197a3c73d10d43fbedfb9ef971
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=629301dc8ba2390e82a234c9d0049083
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=2c59d5cd1bd26adeefd37c136c9787b1
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1@BrowseName"
+        - Name: ns=2;Source2
+          Id: g=c4c7d4c881a419ea92309c21783b4bbd
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=43d05f9781c8be7a95d86d549fbffae9
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols2@BrowseName"
+    - Name: Text
+      Id: g=51311fadc879125a07715e5d53e212e8
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ABC"}
+    - Name: LeftMargin
+      Id: g=be10fe301dbbce94e3853c22b817ff55
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=dfda5d85a4e99ac8cfa8ab2b5e5d6dce
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 170.0
+    - Name: MouseClickEventHandler1
+      Id: g=22db4ab2a22cb25f78d9eae3e764cdc9
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=237c2abd663543df4967e7ba98be9fb9
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=b0ed06bead29df6e7a591da15d309a71
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=04afa2f3ab6411e5008bbb8e793e2063
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=43d9c874c283378b5084846d830032ee
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=535ee4e96688064ae2aaa8f68326b022
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=01a5c6c25e54320a8eca3043f5b0c412
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=c56ccddf3dc358b88b0269500e2d121a
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=73712ed979781e400b9e0014c0675365
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=a3ccd638164dce51c9a0e33be09d70bc
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=2efaa256b97d04580c2f6ba801c1224f
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters"
+            - Name: AliasNode
+              Id: g=bc5161dcfdd5fb5fe1a6f93ab5156689
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=b4d18d680ab7f79ba8d6823884082c49
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=18e60e357e4666e98b76bbe4d633070c
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=6635f4d7bd9233de96ca631ef0b55ce5
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=09097590d44c97a9e301879f232f6426
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=22b7986a7bc7ec48ef9ac74f29563687
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=3fd82943fdb2835d6fd9dcdd2a3ffdb1
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=058db301c3874034f834e583e25e5af3
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=19f502a360059503c1b922e9d82f64f2
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=aeae06157af6cf2b58aa6b8ba509b799
+          Type: PropertyType
+          DataType: UInt16
+  - Name: Symbols
+    Id: g=7a6accddb0b3624ab96cc7863335b2fa
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=07be39f1fb88a16045e485c89033d3e8
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=b1cd85d9e62860daf8f4f01d7bdce8c2
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=c35309e2d4e6b4436dee41bb3d0a2f03
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=a4da8fc31a8236b0b43a28e0475ce391
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=0c3b2ac48a215bf7632e212c402925b0
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=110d5d59825f20becd68235966ae21f3
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=b0540b4625b273efbf443cd6e543d06c
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters@BrowseName"
+    - Name: Text
+      Id: g=a38fa4091e0f269e6562ff077c0c2c6a
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"&123"}
+    - Name: LeftMargin
+      Id: g=62525dd76d02627890093d4596f78c58
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=86d616a1431b9f9d2d8617b16b970057
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 170.0
+    - Name: MouseClickEventHandler1
+      Id: g=d856089163a266ec5cbb19da2bc44faa
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=8072ef658914a5dd6f1ff8cf53933b83
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=a41506ae4522dcb9cebfbc25e944ffe4
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=942fe6a379c90f702a7c616ef1df4360
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=4a1d04f8aa705c80a986d19e088eb375
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=e84c1832ae30e751a2731ff60eb66175
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=7c4b32a7ff3e872c84ee8d3ea0c3a8e4
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=e70d9d454e584e7f58d122f064db1e8b
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=db2a31249be3c27d5039004b771d0445
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=cf22fbeea77d47808c1067b34ccaa69f
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=2bc293574d3fc2216c56ec3f0f0ffee4
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1"
+            - Name: AliasNode
+              Id: g=604f069966fabd7753ff0bde2473a373
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=5ed831121fdd05f85d9bba006165915e
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=efb9768658f0d82669df14d09049c8a8
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=10f3c87acee8a5a74d7c92b0f67624d4
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=55469d5482c11dceb216a0872a87db2e
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=7b43ff43692671648b5b0ddb680c0902
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=b36917499f19d7ea88b1d9e89d21bfc7
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=524dc212906298e32cff930724c2306e
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=51555d229a6a1ccadab78a0996d80075
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=6789dd3f99a637b1a686fe30e1edafca
+          Type: PropertyType
+          DataType: UInt16
+  - Name: KeyboardType
+    Id: g=0b1e80d45d7faee2b3cb7fd92bd4ff7e
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardTypeEnum
+    ModellingRule: Optional
+  - Name: EURange
+    Id: g=def4f392b00acb1b0e25c523278bb7b2
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=ac1c833214fd2fce5dd43ad82e4b42f5
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/RangeType"
+  - Name: EngineeringUnit
+    Id: g=38646941ebdfaf25580d989d0d94e4fb
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=797bdc742e51bdd26daea8deff66922a
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/EUInformationType"
+  - Name: TargetVariable
+    Id: g=c01ab65e7652f7993a80f4739f25ac14
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+- Name: AlphaNumeric_Preedit
+  Id: g=17d339c3c9676ff620a6d6055f67fb96
+  Supertype: VirtualKeyboardPanel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Control
+    Id: g=a12ad969b2c54c398246a54a1acc6bc9
+    Type: Alias
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=d47a0410442a6d8761cc1831e52437f1
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+  - Name: Text
+    Id: g=8fe768a38b35f737da589e2216a52e75
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: PreeditText
+    Id: g=d9c0c0ec57e9d1e1ffa8014975df7f5d
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: ShiftActive
+    Id: g=ceddac37110f5bf14868265c97975553
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: Width
+    Id: g=ee5856bc60c73899f629446d554a4df0
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 630.0
+  - Name: Height
+    Id: g=88e812e31a559673f8c56d070d01c522
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 280.0
+  - Name: Locales
+    Id: g=ba26d58199ebd5bc9162dcbafadf63ee
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: Background
+    Id: g=9ad2cf008e4b94055f42469ea17d8fb1
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=76cf1f40ae94c1b42973811bfb893de9
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=3cb96b2f8984b48e50ffd3dad0ca2281
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: HorizontalAlignment
+      Id: g=c8aa834dbd87a0a10deb631e767a379c
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=3b500a495999f7e39ff59cf1a20b70a5
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: BorderColor
+      Id: g=b02536c1b57a62100ceece61a7dc3ea3
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#d3d3d3"
+    - Name: FillColor
+      Id: g=4db84a87dfe88b5b38183a090610a31c
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#f4f4f4"
+    - Name: CornerRadius
+      Id: g=028f40ac429703d5b2bed79228c3fd7b
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: KeyboardLoader_Preedit
+    Id: g=fc2e3b58c19ea3e6cfbd548abc60255c
+    Type: PanelLoader
+    Children:
+    - Name: Panel
+      Id: g=61c5b87aff3de10fbc66ac7f36667d2a
+      Type: NodePointer
+      DataType: NodeId
+      Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters"
+      Children:
+      - Name: Kind
+        Id: g=572341127bfb89416a8b92ca90ece16d
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+    - Name: CurrentPanel
+      Id: g=0600fb6912551c6e0166df12b79f21ba
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=d5904cf10cdd4e32fb8879f59e327112
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Class: Reference
+      Target: ns=3;i=478
+      Direction: Forward
+    - Name: LeftMargin
+      Id: g=d6272e26387d51259ad006faa122764c
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+    - Name: TopMargin
+      Id: g=ff07acb11112bfeac045e377f66fdf32
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: HorizontalAlignment
+      Id: g=3e30a303a53d68888483de5700758aa9
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=403d1bdb4cf9bf066fcbca9b2db70303
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+  - Name: PreeditTextInput
+    Id: g=ea269d90e9b6bebee7d41edd43204510
+    Type: TextBox
+    Children:
+    - Name: Text
+      Id: g=b22348b774a0a7771d2339cf1dc4f023
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+    - Name: LeftMargin
+      Id: g=51e3a399d2050a74bb4221058aaa77b6
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=7ad96fc8dc950b75668dcf05b2cbd948
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: Height
+      Id: g=d4d3bf87e4cf5498386d3992be284509
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 40.0
+    - Name: TextVerticalAlignment
+      Id: g=936275b620e2a5a296021bfb0f1e58e5
+      Type: BaseVariableType
+      DataType: TextVerticalAlignment
+      ModellingRule: Optional
+      Value: 1
+    - Name: ReadOnly
+      Id: g=0e3196d1d831c7d1b1552dff5fa3ba18
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+    - Name: HorizontalAlignment
+      Id: g=0e4d42fa83bedbf7326ef098fa2aa7f5
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: RightMargin
+      Id: g=9422a189e5ef3a66a716c400c44980b4
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+  - Name: PreeditControl
+    Id: g=0eda12ffbcd3dbaafdec00111c237696
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=6afa74fd7844227361fa8a8d1edfffec
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Name: DynamicLink
+      Id: g=771e84157111ae4e97af35f3c454aee4
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../PreeditTextInput@NodeId"
+  - Name: KeyboardType
+    Id: g=229e58e82089dd9c213a019fd67c373f
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardTypeEnum
+    ModellingRule: Optional
+    Value: 2
+  - Name: KeyboardTypeName
+    Id: g=5d12cdc5ca8546a9e7eff90e64a27b09
+    Type: BaseDataVariableType
+    DataType: String
+    ModellingRule: Optional
+    Value: "AlphaNumeric_Preedit"
+  - Name: SymbolsPage2
+    Id: g=a0c1284aa6acd339016dbf48ac01d5c9
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=23d1507209a7ef9c8ff58337acab2ada
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=28258e01e32c133ace626f4a40472e67
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=32dbb486b10d7a5c1cd985820f3d1537
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=1dca00e5cc9acb77b63308df3734d8d0
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=e84cf4ce82bbe536d71bbd474e4feb10
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader_Preedit}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=a4d77fc4537633170e23c0b5f24e3e22
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=48571efeecd1a388ffea3b0d51cf6517
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1@BrowseName"
+    - Name: Text
+      Id: g=945a57fdc4eaf7ddef4376938557cf14
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"1/2"}
+    - Name: LeftMargin
+      Id: g=b8518fd36a253318140a429182e141b1
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=368db059cf85519004d79254dba8e216
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 170.0
+    - Name: MouseClickEventHandler1
+      Id: g=1ff274c2f211016910b72b87c8bcc949
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=6bd46bf7e690d660276a255cde29b048
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=d37a440faeab4a0949407ebd83a80c0f
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=3917d7c910c8fe8e34f332746e05db6f
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=f834c1faad168bcb4b34220c7e38fcc4
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=3da26d1906d761ac2c33fb3983bc12b9
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=b63232ae393960dac66c938b911efe7a
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader_Preedit}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=3263f1c4624ce28e72866b240a1d62cc
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=86a52ec98deea4598a46ba7dabc3c0a5
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=6bcdf17bd7d2de538fc67996c6fc6cd8
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=7e92317c25a5cee1ac5cdb911dc198b4
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols2"
+            - Name: AliasNode
+              Id: g=f62d93916df394722be7a683abfaf2ce
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=5e484b5e0fbbcb523bf80cfbac4f0f40
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=ec7b5c8ae801d4dcf1b9ea04efe61c9f
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=e57e39890ee6cbc1006e83f6e17ea2cd
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=b38c69dfc90676fced9a8f4952a71e44
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=70833f65bdf70d2b56f747425b4cde93
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=1e7daeeda7ae37d028eb79bde5d6cd5d
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=6be560d5465898b4668c2c27049780d7
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=7e2246177334971753b1f9ad5a4fbe06
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=2a4a283c9f8531655122ce762925fe4a
+          Type: PropertyType
+          DataType: UInt16
+  - Name: SymbolsPage1
+    Id: g=9591f1bea2184875e5824737e356c63b
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=a784e9852588730fdaadf32af27d946f
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=d8cd589275454aee39a8109de896feaf
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=f185c7046e33209be7e0e6ccfe8b4777
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=0dd4d3c7150ebd7dc4315a9cea62f31b
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=58fbebcadef0f8cfd71305ec82e28c5c
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader_Preedit}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=aa53886bf9ff94c7a8811f11b0115a64
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=b261e739024367811004325df21171bd
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols2@BrowseName"
+    - Name: Text
+      Id: g=2acfd7c3271cfe68aaf5b0205f752288
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"2/2"}
+    - Name: LeftMargin
+      Id: g=3f8fc8686756c844d576ae150a87a25d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=5ee541ef03207bfa39100c52efec8a42
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 170.0
+    - Name: MouseClickEventHandler1
+      Id: g=d85be52ddfca7c0bc5f387774145dd40
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=3c7781e2aee31ea67bf7c61c9dbe5e6f
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=f113dd2b1583d3fa290c608b8499bf5f
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=12f4ca0adc9a780eefdcb2e72bf82ed0
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=624dfeca7d353423f3752a285c278f62
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=4c5a098c6373e910033b0f59ed5ec3a6
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=a38984dcede4995d405bc79fb3404035
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader_Preedit}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=a7d4ba06915d224d258822d5b174963e
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=7dd5f4a031ba0335b6ef57784938aed3
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=6ab9a7a1d736cca644079776c56c42d5
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=b555849abd08dbbad2bbe0ac5111cc6a
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1"
+            - Name: AliasNode
+              Id: g=0076c1009fdc20a503e486b1cef7944a
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=b816c0818629d26276ce626d3152e9dd
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=8c3edda9812c5a4d40c35c5a762ff15e
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=b16ad4055503da588b06973845643de4
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=7a0969b57e90b1ae1e0d708e1d9cd681
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=1a01a0138273337a8cbaf83dae9377d1
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=b9db007a7dc46ff76ee88dee0c82ce23
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=66aa93078d8fd45e02c8f96e45d3cbe0
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=459d401f77dc05f6b6ceb7dd88f6da5d
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=d9ed256c93378890689a85784a05136f
+          Type: PropertyType
+          DataType: UInt16
+  - Name: Shift
+    Id: g=ef7fe7dc42f59d9aa9660a2551286539
+    Type: BasicSymbolHorizontalButton
+    Children:
+    - Name: Symbol
+      Id: g=ced13c72627f685403766f869cb7f7da
+      Type: BaseDataVariableType
+      DataType: VirtualKeyboardKeySymbolEnum
+      ModellingRule: Optional
+      Value: 1
+    - Name: ImagePath
+      Id: g=ed1510b2a8373b3540c1291532c037d5
+      Type: BaseDataVariableType
+      DataType: ResourceUri
+      ModellingRule: Optional
+      Value: "ns=7;%PROJECTDIR%/res/Shift_Outline_24x.svg"
+    - Name: Style
+      Id: g=3a5385d52353b39613dca0a30e8925b5
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Default"
+      Children:
+      - Name: KeyValueConverter1
+        Id: g=91df55b523a9d559d588c7a5f1f17470
+        Type: ValueMapConverter
+        Children:
+        - Name: Source
+          Id: g=77e217d2b46421e2df4f4c95fcb20f8d
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=79b9648dff6714814e5885d3ec420f34
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "../../../../ShiftActive"
+        - Name: ns=2;Pairs
+          Id: g=5aa5bd64b1b8d1e7674dbe024d834a4b
+          Type: BaseObjectType
+          Children:
+          - Name: Pair
+            Id: g=d0a2afd1ea3d6fd8ea204a27101fac15
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=e06dcad8f164734e17226b7ea31ac0fb
+              Type: BaseDataVariableType
+              DataType: Boolean
+            - Name: Value
+              Id: g=6496b52b7289747525d495206835a448
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Default"
+          - Name: Pair1
+            Id: g=1d1ae001be7cf21e99051473c768b856
+            Type: ValueMapPair
+            Children:
+            - Name: Key
+              Id: g=e26ca6e7c2c986549b83efb177bebe1c
+              Type: BaseDataVariableType
+              DataType: Boolean
+              Value: true
+            - Name: Value
+              Id: g=250633375b8b60466a6e02e3d5b2cde2
+              Type: BaseDataVariableType
+              DataType: String
+              Value: "Accent"
+    - Name: Visible
+      Id: g=1b7a427fa5feded131526a7e066d3256
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=0a60813587e3a1b6e0d2c75e44125c78
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=3b605f15fb82f370c492d09de14c403f
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=585170040ebe8428a295b997d10a93f7
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=ba8451986c9c1d7cb879ce5b739f69bc
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader_Preedit}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=8d2ff1c8f62f437764eaeaaac9a00f06
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=5e20e580859748ffd81f361ecac30112
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters@BrowseName"
+    - Name: LeftMargin
+      Id: g=c8de3abaf99ed0235935dd0418bfbf60
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=72d5e9a487482ef2eb454892710cb153
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 170.0
+  - Name: Letters
+    Id: g=957f43ec817923445c3c2cf14dafdfff
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=76f7aa83d0379262a33412935504a5f7
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=40bc4fc21e76cb36cc8eca21d1aa19db
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=3ca71e49fc885c6bc54567bb9f4cb82a
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}|{0}=={2}"
+        - Name: ns=2;Source0
+          Id: g=fce49812c08598ba769648888cd8ca4f
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=b21c7445e0f80d3cd9103c4c208c0f7b
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader_Preedit}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=ac141b270158d33a99aca0ff84011a0d
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=0826123ee5437924839b47f29f3e3220
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1@BrowseName"
+        - Name: ns=2;Source2
+          Id: g=807716cab7ba3de6810f5e68442cb197
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=3600fcce188629c6713deaea1c314f07
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols2@BrowseName"
+    - Name: Text
+      Id: g=543878455b598aa266653f3847c8c47b
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"ABC"}
+    - Name: LeftMargin
+      Id: g=1a74b03a303f827ce721883fc6941aea
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=44b3f9937fee6c6cde579791bcc87692
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 220.0
+    - Name: MouseClickEventHandler1
+      Id: g=1310ab5bdd7bead9d30b6731744243c0
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=79a7f628ca333b4c7788231498ff7129
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=72ccf791bac462730cf26f170c8ae099
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=4985768160aa0cc65772468c25ccd66a
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=0cb25631725ed4bf2e7ac0913f45981d
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=f3a51bce077ac965ddd02edc7bb448a7
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=a8a258c834423c84e2c6d26f9c1abadc
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader_Preedit}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=d2a56d9e98432c7447ffaa6bb82eba9a
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=d19383caee9d3affdafab1e826b5dd28
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=ab6ab1c531a4e907d9d7575fe4a4512a
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=b8bafbbcefb6b1e3a88ab05893a847a3
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters"
+            - Name: AliasNode
+              Id: g=07ff6f7ff190cf0faeecea02273b1284
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=4a74d27e6d5f710fb1bf57d2c083cca1
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=21d9838a4537310df08dceb3ceb21e45
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=3ad95a7ae44e627b62f42010ed54549b
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=2f86ff049a91189519a9a9759acbe3b3
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=8147d1cf21fc645e26465cbddb351ad6
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=05d581fe3b9768e505ce27d637800e35
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=3ea5d48d1960cead78b7c30e1461b90f
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=7e3cd86114eb4f434a313ba87c69116d
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=d66e71a04a23cc6e682d73635e014b1a
+          Type: PropertyType
+          DataType: UInt16
+  - Name: Symbols
+    Id: g=59a113940f2c3a61c6c8c0a2da5fc828
+    Type: BasicSwitchPushButton
+    Children:
+    - Name: Visible
+      Id: g=bead6f599c79b029a756c097f663f0e4
+      Type: BaseDataVariableType
+      DataType: Boolean
+      Value: true
+      Children:
+      - Name: ExpressionEvaluator1
+        Id: g=f90c56c28cfbbe50e175d14eb6d2aec2
+        Type: ExpressionEvaluator
+        Children:
+        - Name: Expression
+          Id: g=8baf0a74e60c5c3dffefbb1c0a9452be
+          Type: BaseDataVariableType
+          DataType: String
+          ReferenceType: HasParameter
+          ModellingRule: Optional
+          Value: "{0}=={1}"
+        - Name: ns=2;Source0
+          Id: g=8e65063455172843ba3f09474017db53
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=84cc6b43b9567ca1bd2e87e181032df0
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{KeyboardLoader_Preedit}/CurrentPanel@BrowseName"
+        - Name: ns=2;Source1
+          Id: g=bc2b5fecd63a2dd9b4f8c6dac7bf2411
+          Type: BaseDataVariableType
+          DataType: BaseDataType
+          ReferenceType: HasSource
+          Children:
+          - Name: DynamicLink
+            Id: g=e6d968d359fbd14b38202008a2bb34a8
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/Letters@BrowseName"
+    - Name: Text
+      Id: g=1d658b2919d3d6904d57a68c113675ba
+      Type: BaseDataVariableType
+      DataType: LocalizedText
+      Value: {"LocaleId":"en-US","Text":"&123"}
+    - Name: LeftMargin
+      Id: g=99d3029da8beea3f75d6ef757550d67d
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=835b72e60b7653a14b118b14920a57cc
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 220.0
+    - Name: MouseClickEventHandler1
+      Id: g=38deec15731c598627954a604e2363bf
+      Type: EventHandler
+      Children:
+      - Name: ListenEventType
+        Id: g=c2cf8c3eb0323ab321193b750359b181
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/EventTypes/BaseEventType/MouseEvent/MouseClickEvent"
+      - Name: MethodsToCall
+        Id: g=998229f9491aca34af39f66f6c3541f7
+        Type: BaseObjectType
+        Children:
+        - Name: MethodContainer1
+          Id: g=a4b4550735d75a0ddf037c1ec8cb2179
+          Type: BaseObjectType
+          Children:
+          - Name: ns=2;ObjectPointer
+            Id: g=8aff9ca50078d79e068ebcb3f43454ff
+            Type: NodePointer
+            DataType: NodeId
+            Children:
+            - Name: Kind
+              Id: g=2e50624ecd8011b3fd41c9b7d3e08b97
+              Type: PropertyType
+              DataType: NodeId
+              Value: "/Types/ObjectTypes/BaseObjectType"
+            - Name: DynamicLink
+              Id: g=c8f3dc84619a66793703395f3a98ebf4
+              Type: DynamicLink
+              DataType: NodePath
+              Value: "{KeyboardLoader_Preedit}@NodeId"
+              Children:
+              - Name: Mode
+                Id: g=96a65111d3b0bc03eff65b7e6af52083
+                Type: BaseVariableType
+                DataType: DynamicLinkMode
+                ModellingRule: Optional
+                Value: 2
+          - Name: ns=2;Method
+            Id: g=f799a9f6c94c1d4323c81937ed5eaab4
+            Type: BaseDataVariableType
+            DataType: String
+            Value: "ChangePanel"
+          - Name: InputArguments
+            Id: g=ab09301a12cb12e9b9720a5dd381857a
+            Type: BaseObjectType
+            Children:
+            - Name: NewPanel
+              Id: g=59147fdefacfc842fca55423a7a9f4ac
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelNewPanelDescription"}
+              Value: "/Objects/Training_FTToptix_05_03_2026/UI/Keyboards/Basic Keyboards/AlphaNumeric panels/NumbersAndSymbols1"
+            - Name: AliasNode
+              Id: g=2ed0277e300a34ad73d29f6a79611fe7
+              Type: BaseDataVariableType
+              DataType: NodeId
+              Description: {"NamespaceIndex":3,"TextId":"ChangePanelAliasNodeDescription"}
+              ValueRank: ScalarOrOneDimension
+      - Name: EventArguments
+        Id: g=e4f3e3ad6f57eee8a5280e95c0effdd0
+        Type: MouseClickEvent
+        Children:
+        - Name: EventId
+          Id: g=7575cc8cb76dafbabc8f8331385f68fb
+          Type: PropertyType
+          DataType: ByteString
+        - Name: EventType
+          Id: g=71561ed8af5397e3c1189b48a9a20110
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceNode
+          Id: g=57301dbd7bffe649d427ab01f2dd9972
+          Type: PropertyType
+          DataType: NodeId
+        - Name: SourceName
+          Id: g=59c502fcbb1e37f2eb7ec127e95fd851
+          Type: PropertyType
+          DataType: String
+        - Name: Time
+          Id: g=4b36a41c49eda301f7f94f98c6ebefba
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: ReceiveTime
+          Id: g=116e4a109c70dd3d6a41f2f8ff66d3e1
+          Type: PropertyType
+          DataType: UtcTime
+        - Name: Message
+          Id: g=98fff7bd5358f6dfaf88acf487841cec
+          Type: PropertyType
+          DataType: LocalizedText
+        - Name: Severity
+          Id: g=3c29041620120ad52afdc80c6c727946
+          Type: PropertyType
+          DataType: UInt16
+  - Name: EURange
+    Id: g=dd01d0cf77256e9fa3b7bad6452850cf
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=94c43a61c702a5923dff2ec4cf5a5279
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/RangeType"
+  - Name: EngineeringUnit
+    Id: g=230b5136919ff4a039a710f39938ccda
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=5aa9264d033e4db70fa23e1644c9d31d
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/EUInformationType"
+  - Name: TargetVariable
+    Id: g=b3886c5ef823d1056f585d9bfac309b8
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+- Name: Numeric
+  Id: g=328264b1f5f9455ddada6af3a4dad8c6
+  Supertype: VirtualKeyboardPanel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Control
+    Id: g=73a2512e5e31b443614d3a83ee2dedf8
+    Type: Alias
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=c7e7b206eddc0f08fac3ddafdebd3c44
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+  - Name: Text
+    Id: g=0fc2d24ab8bc64667abc84135079925d
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: PreeditText
+    Id: g=56d9d45be59653528470f93a7f7ada48
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: ShiftActive
+    Id: g=4982806d37dfe1187086fd665716eae9
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: Width
+    Id: g=85bcba52e6f853571957b8124795e913
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 270.0
+  - Name: Height
+    Id: g=e83b987a197cbadf6a4ab308fe541f6c
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 230.0
+  - Name: Locales
+    Id: g=9a5a86695339b7ec9cf40ad9076ab7f5
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ModellingRule: Optional
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: Background
+    Id: g=ca28a10933d345983fffda618bb3b0e7
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=3542061f8e4e35dae4a595c1b1388045
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=81223031234607ed947b93ac8d3635a0
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: HorizontalAlignment
+      Id: g=bf5209bf8f549c10af117213e38e0ceb
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=27466218fe3d318438a2618f80b74095
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: BorderColor
+      Id: g=5ffcdd9cffd6b23581bbfed9bff1efb3
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#ff0000"
+    - Name: FillColor
+      Id: g=ed57c8dafec1739d94dac53068df81a5
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#ff0000"
+    - Name: CornerRadius
+      Id: g=f4381c0a9f4843c4126595c9f41b376f
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: KeyboardType
+    Id: g=c669174c20679cf4f59ab27b37b1c117
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardTypeEnum
+    ModellingRule: Optional
+    Value: 1
+  - Name: Key Layout
+    Id: g=c27bd01c8821be667bf0c4e7fd3296c3
+    Type: GridLayout
+    Children:
+    - Name: Rows
+      Id: g=057afd5f0f36bc65b0445ea01a0c52cb
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["40","40","40","40"]
+    - Name: Columns
+      Id: g=aec799e730b95562e82d86fc4aad3691
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["50","50","50","50"]
+    - Name: LeftMargin
+      Id: g=c0f28dc787d14dfd753c9a02aea12772
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=f456a85c8b98a7a390eca8745cab949b
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: 7
+      Id: g=7e49ee31dc7c31923c530c37ad3b0575
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=c2f40765e404da3fcaac918ed65baca4
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "7"
+      - Name: Text
+        Id: g=1d812aae26f2723e8953e5daa7cd9b97
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"7"}
+    - Name: 8
+      Id: g=421b30523ca5d571727cd6f74a6bf60f
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=8420e67b19a5208c1cfff2fcca8b6628
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "8"
+      - Name: Text
+        Id: g=81e3b5094217b2552ae9d40a32fdb46e
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"8"}
+    - Name: 9
+      Id: g=8df67dcfa6772465d8a5edfd329612e6
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=2992ed062c2f2770f6c43b7bb13a21a1
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "9"
+      - Name: Text
+        Id: g=7328adddc98399b13fc79a412453d507
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"9"}
+    - Name: Backspace
+      Id: g=9bb151de88b2b8bbd8db81cd9aeaf1a7
+      Type: BasicSymbolVerticalButton
+      Children:
+      - Name: Symbol
+        Id: g=9948eaea6d7721af27f94c85e3d236c8
+        Type: BaseDataVariableType
+        DataType: VirtualKeyboardKeySymbolEnum
+        ModellingRule: Optional
+        Value: 2
+      - Name: ImagePath
+        Id: g=bedcd6e9bb4806cd4b5f200dc842f227
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: Optional
+        Value: "ns=7;%PROJECTDIR%/res/Backspace_Outline_24x.svg"
+      - Name: ns=3;GridLayoutProperties
+        Id: g=e7d207cf0261e214d475535d9efd009e
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":3,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowSpan
+          Id: g=c1f7aa48dd1ad0a4f1cd849e49f2c51e
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+    - Name: 4
+      Id: g=3cd82e061f0819d93540fb2fd3bb1b2b
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=8376e088693b08e877c609a7db23a6a2
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "4"
+      - Name: Text
+        Id: g=c0382f4f1d9502a96c485aaba5032096
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"4"}
+    - Name: 5
+      Id: g=3262c4a4548b9dadc986c7fb466d6094
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=736d06003ac69acfc61145fac0f1f29d
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "5"
+      - Name: Text
+        Id: g=67faed51f6f439ae88122c7fe50c5a59
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"5"}
+    - Name: 6
+      Id: g=775df78a5abfb9be8c306f58fa8e295f
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=f6285c5544fc86354498d971136b532c
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "6"
+      - Name: Text
+        Id: g=2bd2094b4165b5f9c50c5191731ea492
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"6"}
+    - Name: 1
+      Id: g=994e55556bb0778018b4f9a68288829c
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=99fedae992b0d5ce3cffe52c5dd3101c
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "1"
+      - Name: Text
+        Id: g=1a9c8d0b5a99f520240a3171562d64e1
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"1"}
+    - Name: 2
+      Id: g=f4a285373d5c2eaf935ced73bd0324fc
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=a58d00c01863ba58bb9e176a08847a30
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "2"
+      - Name: Text
+        Id: g=264fe837054556561b4eed0f3d72823f
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"2"}
+    - Name: 3
+      Id: g=ca2cb1edfb20c6cf41aaff4ea422877a
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=6975dbc14d2d526abf91f787d4b71962
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "3"
+      - Name: Text
+        Id: g=a37dd0e4a3176d386fde10e3e55022cc
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"3"}
+    - Name: Enter
+      Id: g=6a761cea7075d2de38cb089c0b5cebef
+      Type: BasicSymbolVerticalButton
+      Children:
+      - Name: ImagePath
+        Id: g=1155784c4f77bc5916f1b5ad4905054c
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: Optional
+        Value: "ns=7;%PROJECTDIR%/res/Enter_Outline_24x.svg"
+      - Name: ns=3;GridLayoutProperties
+        Id: g=b4106f8191c1c0a040f5811d22a33c1d
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":3,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: RowSpan
+          Id: g=634102823d982efb430541b28aaf86d1
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+    - Name: 0
+      Id: g=8b760ca38fd15442aec2371cc5a9b771
+      Type: BasicTextButton
+      Children:
+      - Name: Width
+        Id: g=0e7becb2f411c155fabe63c575971a6e
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 110.0
+      - Name: Key
+        Id: g=555469a3984c20dc64d8c5e56fba3079
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "0"
+      - Name: Text
+        Id: g=bf435e83e38e10522bf56b0abe43ca10
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"0"}
+      - Name: ns=3;GridLayoutProperties
+        Id: g=4bd601f7e3d55cef5f3b42325f0a9bdf
+        Type: GridLayoutProperties
+        DisplayName: {"NamespaceIndex":3,"TextId":"GridLayoutPropertiesDisplayName"}
+        Children:
+        - Name: ColumnSpan
+          Id: g=f2d5826461459a0be2363a6d7e2d57fd
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+    - Name: Dot
+      Id: g=a46f8dacee2a9be3c1b98581cfa80c32
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=241b47e76b0c5a32c20dd84fa2ec756e
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "."
+      - Name: Text
+        Id: g=f095bdaf0b32ee080d5354bbda5651b6
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"."}
+    - Name: VerticalGap
+      Id: g=91033be23e124a72c7945b36cab8eed0
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: HorizontalGap
+      Id: g=41ddfc89444b985e52603c3093251818
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: EURange
+    Id: g=573ff476d3e319d75d3afa4989c82a1a
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=365759860f7cb5946aaead3d28d20f17
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/RangeType"
+  - Name: EngineeringUnit
+    Id: g=34c8a50e3d4fbfe70b7a4b738f849075
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=eaa3d4f724b25798659d02b64d00f242
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/EUInformationType"
+  - Name: TargetVariable
+    Id: g=a538ac8a3797168dbc149f3f3778cf04
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+- Name: Numeric_Preedit
+  Id: g=7e77ede6bdba65b1c27b38b4f0bf7543
+  Supertype: VirtualKeyboardPanel
+  ReferenceType: HasComponent
+  Children:
+  - Name: Control
+    Id: g=ff0513119fc953e4a7aaae1294727bbc
+    Type: Alias
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=c75fdd0acb980feaabf9447482f3d465
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+  - Name: Text
+    Id: g=78869885c45c84de24a457738fea346b
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: PreeditText
+    Id: g=b48368266824bad0fff42a526d5bc59e
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    AccessLevel: Read
+  - Name: ShiftActive
+    Id: g=fd2b21f4900087c2a0d8f0666d1e96b8
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: Width
+    Id: g=440484a2b28e2fb9f46d5bc095912e0d
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 270.0
+  - Name: Height
+    Id: g=f6c884cdc749d43c02fa2fcc29ec87c5
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 280.0
+  - Name: Locales
+    Id: g=d6c1f12b3c20c6f746a33ebff9b1c597
+    Type: BaseDataVariableType
+    DataType: LocaleId
+    ModellingRule: Optional
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["en-US"]
+  - Name: Background
+    Id: g=e58d8a20fa7da372408afa73ec2e3e72
+    Type: Rectangle
+    Children:
+    - Name: Width
+      Id: g=a1534887e4d6ddd884e77387e7441aa3
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: Height
+      Id: g=edf1d29fa1c41656d2cbb22b527fddd1
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 50.0
+    - Name: HorizontalAlignment
+      Id: g=f3bc2e6fc57846257a3de587f490b6e3
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=891c4b9eaa278d8764c6641c099a14e0
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: BorderColor
+      Id: g=41ff188c79426b7218f2a563fbb243ce
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#d3d3d3"
+    - Name: FillColor
+      Id: g=f84cac0b7a517a7597a6857589b1bd17
+      Type: BaseDataVariableType
+      DataType: Color
+      ModellingRule: Optional
+      Value: "#f4f4f4"
+    - Name: CornerRadius
+      Id: g=3678223306c97e39a7727281c853bc92
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: PreeditTextInput
+    Id: g=408ad9dc31f23a6b66af1540e4d69a2c
+    Type: SpinBox
+    Children:
+    - Name: Value
+      Id: g=5a10575675371ac0ba711a473e70383c
+      Type: BaseDataVariableType
+      DataType: Double
+    - Name: Width
+      Id: g=71930d20c82c6eca959a26c978320f8c
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 230.0
+    - Name: LeftMargin
+      Id: g=a924f23cc77368fa3264ef088fe0dad0
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=15fb1f5764ac1a8f21052d214dbc782c
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: Height
+      Id: g=2cda3b5ded0566ede2aa2b4b9d1a5af6
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 40.0
+    - Name: ShowButtons
+      Id: g=550c0fbe25c797492ca70243bd585c2b
+      Type: BaseDataVariableType
+      DataType: Boolean
+      ModellingRule: Optional
+  - Name: Key Layout
+    Id: g=23d311b41e308c8c4e2e585f1caf001a
+    Type: GridLayout
+    Children:
+    - Name: Rows
+      Id: g=74c126ff80c776f4a047df140942feca
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["40","40","40","40"]
+    - Name: Columns
+      Id: g=219e87f5a5763a4b338143e82c968b2f
+      Type: BaseDataVariableType
+      DataType: String
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: ["50","50","50","50"]
+    - Name: LeftMargin
+      Id: g=6df651373ddd63b7c23cef2ab45b35cb
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 20.0
+    - Name: TopMargin
+      Id: g=f38052f4299dd6faeeac442cf978cd5a
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 70.0
+    - Name: 7
+      Id: g=80b59251174f0b6b491a4420dd18184a
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=26873a9dab52e847e08f1d172dcac657
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "7"
+      - Name: Text
+        Id: g=27cb313d32639831a2037dae91b3ed12
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"7"}
+    - Name: 8
+      Id: g=f4264a77d71f12706ca79a240e523346
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=2859e508970580be0811edd05157e2d2
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "8"
+      - Name: Text
+        Id: g=92d3b02711e5ec8eb428a0aec767d447
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"8"}
+    - Name: 9
+      Id: g=2806ed279dedd6366f4c813f67b7cd85
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=4217236f0d144bfcce29c2fc5e0594f2
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "9"
+      - Name: Text
+        Id: g=51f9c8533fed6435e78379132f7c9a74
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"9"}
+    - Name: Backspace
+      Id: g=2df2325600e5d09f58c68fbf3cbebe5d
+      Type: BasicSymbolVerticalButton
+      Children:
+      - Name: Symbol
+        Id: g=ece8e55fa313684c9f61186ca07fc02a
+        Type: BaseDataVariableType
+        DataType: VirtualKeyboardKeySymbolEnum
+        ModellingRule: Optional
+        Value: 2
+      - Name: ImagePath
+        Id: g=d783b69c73db6eebc9071db86aab08ae
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: Optional
+        Value: "ns=7;%PROJECTDIR%/res/Backspace_Outline_24x.svg"
+      - Name: ns=3;GridLayoutProperties
+        Id: g=28f808f3c5d496fb415dd3142d97c69d
+        Type: GridLayoutProperties
+        Children:
+        - Name: RowSpan
+          Id: g=41bd2ba75a6c9005c28c5ce791d16639
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+    - Name: 4
+      Id: g=3cbce7ded9cdaad4ee9ff808df6d7399
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=4dc1e6d288bd9f53bef5d3e0b6ed3909
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "4"
+      - Name: Text
+        Id: g=8b33d39ffd637af04119378567c348fb
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"4"}
+    - Name: 5
+      Id: g=a54e877855328da5a146cd563c67178b
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=9a833b6a532a8ac8f14c416ffdf14952
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "5"
+      - Name: Text
+        Id: g=6afbe8dcf1cdb21db2d6fb7d20b86b2c
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"5"}
+    - Name: 6
+      Id: g=137bf053c404371bd29e3721586094a1
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=4e0c85138d0d1950954b514bdd824c60
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "6"
+      - Name: Text
+        Id: g=ee82ed0e37e3581bc1c321f44c0e7c66
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"6"}
+    - Name: 1
+      Id: g=ca162679b78a0bf22f73310ea0c957e5
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=9c01ba94f055fabe662bab83beca68c5
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "1"
+      - Name: Text
+        Id: g=1bd59c8030634c26713918d788813d8b
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"1"}
+    - Name: 2
+      Id: g=921949f4aa6043206c47159619f3208b
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=9b94bbf52f1b36f45034d4043fad4242
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "2"
+      - Name: Text
+        Id: g=1503fd7ea264e46f1fe1b21405149094
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"2"}
+    - Name: 3
+      Id: g=f0039abdabd1b729418e9a32d8184fb0
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=06b698512e0f1f0c6a9d74e76f908010
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "3"
+      - Name: Text
+        Id: g=9cf78a45ba847431e6c1607f12e6b1ba
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"3"}
+    - Name: Enter
+      Id: g=964ca77c35e725f603aabb2ecc49ac55
+      Type: BasicSymbolVerticalButton
+      Children:
+      - Name: ImagePath
+        Id: g=d182a8dc2e79f6530bcac6fa1d40ab6d
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: Optional
+        Value: "ns=7;%PROJECTDIR%/res/Enter_Outline_24x.svg"
+      - Name: ns=3;GridLayoutProperties
+        Id: g=b4e4fb27b3eb49694d3cc3bf7c2cb1fb
+        Type: GridLayoutProperties
+        Children:
+        - Name: RowSpan
+          Id: g=c8c9da5936d570dd5fb936c5b73fc8c6
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+    - Name: 0
+      Id: g=13c3e008897d0c228e4f1f2d85de9642
+      Type: BasicTextButton
+      Children:
+      - Name: Width
+        Id: g=523c7dbfaa240958a64ac7855a946bb2
+        Type: BaseVariableType
+        DataType: Size
+        ModellingRule: Optional
+        Value: 110.0
+      - Name: Key
+        Id: g=795ab094d9da1c2837e2dcb93b0120e5
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "0"
+      - Name: Text
+        Id: g=a8c14674ef822e57b4594b1289354f79
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"0"}
+      - Name: ns=3;GridLayoutProperties
+        Id: g=be1c38c4f106a4db1c87df2a3594b4cb
+        Type: GridLayoutProperties
+        Children:
+        - Name: ColumnSpan
+          Id: g=492fcff0cd3ab6d7586996fe50df3939
+          Type: BaseDataVariableType
+          DataType: Int32
+          ModellingRule: Optional
+          Value: 2
+    - Name: Dot
+      Id: g=983bc7dabeaff38f7efa581b3c766590
+      Type: BasicTextButton
+      Children:
+      - Name: Key
+        Id: g=c7eba548dd88c5d3b3c8d158d94455cb
+        Type: BaseDataVariableType
+        DataType: String
+        ModellingRule: Optional
+        Value: "."
+      - Name: Text
+        Id: g=48e60ced98c70e7dc8f27ccfa22564ae
+        Type: BaseDataVariableType
+        DataType: LocalizedText
+        ModellingRule: Optional
+        Value: {"LocaleId":"en-US","Text":"."}
+    - Name: VerticalGap
+      Id: g=b4beab8147cdd8d0595aea36636b0f1c
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+    - Name: HorizontalGap
+      Id: g=731f7ee20d6303b12cb510807032aa9b
+      Type: BaseDataVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 10.0
+  - Name: KeyboardType
+    Id: g=a7805518eb29887942bac0809a4fab8d
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardTypeEnum
+    ModellingRule: Optional
+    Value: 2
+  - Name: PreeditControl
+    Id: g=7f19a85d3b32c899d648730b67ae83e7
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=84733f23dc270fa3285bca2d6da07c94
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Name: DynamicLink
+      Id: g=aaa53393be91690624f5a26a40f44925
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "../PreeditTextInput@NodeId"
+  - Name: KeyboardTypeName
+    Id: g=5dc1e67765dcfdfd58fed3f9848db047
+    Type: BaseDataVariableType
+    DataType: String
+    ModellingRule: Optional
+    Value: "Numeric_Preedit"
+  - Name: EURange
+    Id: g=4c1d12b4cd5d5e1afd02af9741c3a8c8
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=fc70be4bfc1bdba50c2f80e3c59d60cd
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/RangeType"
+  - Name: EngineeringUnit
+    Id: g=9f7798f1266d0878b6e41410dc0cf9da
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=cfcef0186d0ad889df2eaa5cb9534439
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/PropertyType/EUInformationType"
+  - Name: TargetVariable
+    Id: g=eb5b281f31ab82d43bf03f48393489e0
+    Type: BaseDataVariableType
+    DataType: NodeId
+    AccessLevel: Read
+- File: AlphaNumeric_panels/AlphaNumeric_panels.yaml
+- File: Basic_keys/Basic_keys.yaml
+- Name: ns=4;LibraryReference
+  Id: g=eeaf5beff7141396c93f53d49bc7c3ae
+  Type: ObjectLibraryReference
+  DataType: ObjectLibraryReferenceDataType
+  Value: 
+   {
+    "TypeId": {
+     "Id": 72,
+     "Namespace": 4
+    },
+    "Body": {
+     "libraryGuid": "f331a7e12232f085e6e83b5aa81746cb",
+     "objectGuid": "680ca9fa8b0b7f55dd549caf92ba7f87",
+     "objectVersion": 1,
+     "highestIgnoredVersion": 0
+    }
+   }

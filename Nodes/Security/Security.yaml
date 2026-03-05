@@ -1,0 +1,54 @@
+Name: Security
+Id: g=69b63ec1680bb66226168ed8c16521a0
+Type: SecurityCategoryFolder
+Children:
+- File: Users/Users.yaml
+- File: Groups/Groups.yaml
+- File: Roles/Roles.yaml
+- Name: SuperUser
+  Id: g=2a0a31a38baeb75dfe3334cf478640cd
+  Type: UserType
+  Children:
+  - Name: Password
+    Id: g=2a173033c463680c2586198b73bcf7e3
+    Type: Password
+    DataType: Password
+    ReferenceType: HasProperty
+    AccessLevel: Read
+    Children:
+    - Name: Hash
+      Id: g=df1f086e59bceea99f22c00dd30287fb
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      Value: 
+       {
+        "TypeId": {
+         "Id": 252,
+         "Namespace": 1
+        },
+        "Body": {
+         "Hash": [203,185,91,162,124,189,160,59,151,127,95,100,56,189,138,202,92,25,239,53,198,44,152,182,63,239,62,101,199,170,28,254],
+         "Salt": [71,221,35,153,42,211,13,181,144,246,226,22,143,241,41,247,210,186,182,1,100,40,180,166,29,218,197,223,176,105,115,233]
+        }
+       }
+    - Name: ChangeTimestamp
+      Id: g=1dc8ff14da858788a696f76b098c08b6
+      Type: PropertyType
+      DataType: UtcTime
+      AccessLevel: Read
+      Value: "2026-03-05T11:09:43.0130546"
+    - Name: History
+      Id: g=20fb90f3db7ac26f60df9b0350398ed3
+      Type: PropertyType
+      DataType: PasswordHash
+      AccessLevel: Read
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":252,"Namespace":1},"Body":{"Hash":[203,185,91,162,124,189,160,59,151,127,95,100,56,189,138,202,92,25,239,53,198,44,152,182,63,239,62,101,199,170,28,254],"Salt":[71,221,35,153,42,211,13,181,144,246,226,22,143,241,41,247,210,186,182,1,100,40,180,166,29,218,197,223,176,105,115,233]}}]
+  - Class: Reference
+    Type: HasGroup
+    Target: g=47d950c1714d410816a42ae05014779d
+  - Class: Reference
+    Type: HasGroup
+    Target: g=54f103d39bdb70fa1e47a4493db458f6

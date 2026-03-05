@@ -1,0 +1,138 @@
+Name: Translations
+Id: g=f3176a36994641b6ebdd5a306f81382a
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Id: g=d9e979add5aa1d3e09234704bd521eee
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [64,4],
+    "Body": [
+     "","en-US","it-IT","ru-RU",
+     "Save","Save","","",
+     "RecipeControllerLegacyRecipe","Recipe","","",
+     "Delete","Delete","","",
+     "RecipeControllerLegacyDeleted","deleted","","",
+     "Load","Load","","",
+     "Apply","Apply","","",
+     "RecipeControllerLegacyEmptyRecipeName","Recipe name is empty","","",
+     "RecipeControllerLegacyCreatedAndSaved","created and saved","","",
+     "RecipeControllerLegacyRecipeLoaded","Recipe loaded","","",
+     "RecipeControllerLegacyRecipeApplied","Recipe applied","","",
+     "RecipeControllerLegacySaved","saved","","",
+     "RecipesEditorLegacyRecipeSchemaNotFound","RecipeSchema variable not found","","",
+     "RecipesEditorLegacyRecipeSchemaNotSet","RecipeSchema not set","","",
+     "RecipesEditorLegacyRecipeNotFound","Recipe not found","","",
+     "RecipesEditorLegacyNotARecipe","is not a recipe","","",
+     "RecipesEditorLegacyNotFound","not found","","",
+     "RecipesEditorLegacyStoreOfSchema","Store of schema","","",
+     "RecipesEditorLegacyNotSet","is not set","","",
+     "RecipesEditorLegacyStore","Store","","",
+     "RecipesEditorLegacyNotAStore","is not a store","","",
+     "RecipesEditorLegacyEditModelOfSchema","EditModel of schema","","",
+     "ApplicationFolder","Application folder","","",
+     "ProjectFolder","Project folder","","",
+     "Filename","File name","","",
+     "Size","Size","","",
+     "Old password","Old password","","",
+     "LoginFormPasswordExpired","Password expired","","",
+     "Login","Login","","",
+     "New password","New password","","",
+     "Password","Password","","",
+     "Confirm password","Confirm password","","",
+     "Change password","Change password","","",
+     "Your password is expired. Please enter a new one","Your password is expired.\nPlease enter a new one.","","",
+     "Current User:","Current User:","","",
+     "Logout","Logout","","",
+     "ChangePasswordFormSuccessMessage","Password changed successfully","","",
+     "ChangePasswordFormWrongOldPasswordMessage","Wrong old password","","",
+     "ChangePasswordFormPasswordAlreadyUsedMessage","Password already used","","",
+     "ChangePasswordFormPasswordChangedTooRecentlyMessage","Password changed too recently","","",
+     "ChangePasswordFormPasswordTooShortMessage","Password too short","","",
+     "ChangePasswordFormUserNotFoundMessage","User not found","","",
+     "ChangePasswordFormUnsupportedOperationMessage","Unsupported operation","","",
+     "ChangePasswordFormPasswordMismatchMessage","Passwords do not match","","",
+     "LoginFormLoginSuccessful","Login successful","","",
+     "LoginFormAuthenticationFailed","Authentication failed","","",
+     "LoginFormInvalidAuthenticationModeForUser","Invalid authentication mode for user","","",
+     "Create","Create","","",
+     "Groups","Groups","","",
+     "EmptyUserList","No users in list","","",
+     "Name","Name","","",
+     "PasswordChangedTooRecently","Password changed too recently","","",
+     "Roles","Roles","","",
+     "Cancel","Cancel","","",
+     "Locale:","Locale:","","",
+     "CannotCreateUserWithEmptyUsername","Cannot create user with empty username","","",
+     "UnableToGetUsers","Unable to get users","","",
+     "UsernameAlreadyExists","Username already exists","","",
+     "UserNotFound","User not found","","",
+     "PasswordAlreadyUsed","Password already used in the past","","",
+     "PasswordTooShort","Password too short","","",
+     "UnsupportedOperation","Unsupported operation","","",
+     "ChangesAppliedSuccessfully","Changes applied successfully","","",
+     "hello","hello","ciao","ПРИВЕТ"
+    ]
+   }
+- Name: ImportAndExportTranslations
+  Id: g=3403092faf9467afbb5614b11d2569a9
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: BehaviourStartPriority
+    Id: g=e2339b2a384e0d1f3106e0ac42dd8059
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Name: CSVPath
+    Id: g=9f7a525461e71420f149faa299e85523
+    Type: BaseDataVariableType
+    DataType: AbsoluteResourceUri
+  - Class: Method
+    Name: ExportTranslations
+    Id: g=baf5a987cee86d8c8e38b401826342bc
+  - Class: Method
+    Name: ImportTranslations
+    Id: g=8ccd72217ad8720eb6545fc259b01e1f
+  - Name: CharacterSeparator
+    Id: g=4967bcf48b2b5e78109ed1572eb3c993
+    Type: BaseDataVariableType
+    DataType: String
+    Value: ","
+  - Name: WrapFields
+    Id: g=b9531923f7c03f3783ed7edcf832ed15
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: LocalizationDictionary
+    Id: g=d5a833c33dbaf984e8201d1d8affc646
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/Translations/LocalizationDictionary1"
+    Children:
+    - Name: Kind
+      Id: g=dd0558f03ed7ede16fee470937085b69
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/LocalizationDictionary"
+  - Name: ns=4;LibraryReference
+    Id: g=4252631ef17cb25c6a6e0adb2b11aaf7
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 4
+      },
+      "Body": {
+       "libraryGuid": "f0701375ee41467993d632db6a8fdaa5",
+       "objectGuid": "e7cab90d0ab7e8b5b02218e38bca9a0e",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }

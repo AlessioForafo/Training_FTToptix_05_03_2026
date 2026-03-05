@@ -1,0 +1,899 @@
+Name: UI
+Id: g=031845ea3e8c33b4269aa278744683e1
+Type: UICategoryFolder
+Children:
+- Name: DefaultStyleSheet
+  Id: g=8da2b5865c73184b748c69f73d34bedf
+  Type: StyleSheet
+  Children:
+  - Name: ButtonStyles
+    Id: g=ce796aefe7ff08a7f32fc6027ae9b46b
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=5e04d91854f270165e1d02099f74ace1
+      Type: ButtonStyle
+    - Name: Accent
+      Id: g=df4a60ac2a95acff6d0424260cb0ca44
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=0f3d817de7b86af2f9499d4d489c5d04
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: BorderColor
+        Id: g=3008087f05efbea3ea3db18e0901934d
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#075982"
+      - Name: TextColor
+        Id: g=5b28145c78843e3989dc54aa036636df
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+    - Name: BorderedRectangular
+      Id: g=e634955f742207c048f57bd3ed2270e4
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=671be210d526f30ef75bad4b61835317
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=6613f655d198709d87d0ff23ea464c92
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=f48f8225f1b3b25261751685df0a5338
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: BorderWidth
+        Id: g=573d01d5ab760ce949c7d875a9584fcb
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+    - Name: BorderedCircular
+      Id: g=1c27fceecc6bcc76c4401daa372deac0
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=19b0bbd802dcfe099fb3f7377322210a
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#0fafff"
+      - Name: TextColor
+        Id: g=38d5134d99d1364f2ee4708514a3587b
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=5f25c4d9537996c1e9969e56d9f67d13
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#e4e4e4"
+      - Name: BorderWidth
+        Id: g=379263d9dd340563328fb4b2fed81fa8
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+      - Name: Radius
+        Id: g=e47c35f323940877e561f60dc12fb7f7
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: -1.0
+    - Name: Emergency
+      Id: g=ef9717f431c8b2737189e6dc0ce1abf9
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=3ad7824d1960e076f3991cf017aa9793
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#eb001b"
+      - Name: TextColor
+        Id: g=c7d28edf49ac649386efd63b8122be76
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#ffffff"
+      - Name: BorderColor
+        Id: g=8630a3dd011b8522bd46e369dceea492
+        Type: BaseDataVariableType
+        DataType: Color
+        Value: "#f8e71c"
+      - Name: BorderWidth
+        Id: g=aa42a5f6305c8f4ee63e2524dda6ee45
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 5.0
+      - Name: Radius
+        Id: g=b2b405a3d20fc197b274b0e5643b9862
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: -1.0
+    - Name: Transparent
+      Id: g=0581a7dc43f436325fe053bb74e8e0dc
+      Type: ButtonStyle
+      Children:
+      - Name: Color
+        Id: g=01a1e2f816726e7fd94bcb0eeeb98f9e
+        Type: BaseDataVariableType
+        DataType: Color
+      - Name: BorderColor
+        Id: g=068fb960a3ae88ecf589fab1abfe7b39
+        Type: BaseDataVariableType
+        DataType: Color
+      - Name: BorderWidth
+        Id: g=21c701608fd67cd0be89a0321eea97c0
+        Type: BaseDataVariableType
+        DataType: Size
+  - Name: InputBoxStyles
+    Id: g=74c978432b6f273ef5e2ea8534c9785a
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=2f6227c9c07d96d9dd5a17e6aea9344d
+      Type: InputBoxStyle
+  - Name: SwitchStyles
+    Id: g=baac2080c1246da31a3eb5d9a562abb4
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=1047d6e854f28be56ccdfa71b4884d71
+      Type: SwitchStyle
+  - Name: GaugeStyles
+    Id: g=6ada4b7a7bcae9e0b72bb586f4608369
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=8041cbd31d98b8fef958640a63fab624
+      Type: GaugeStyle
+  - Name: NavigationPanelStyles
+    Id: g=6fbb5412b1cf6214342d1fecb8e2e69c
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=f97b55f860c7c9aa3b5c2aa7022bd8e0
+      Type: NavigationPanelStyle
+  - Name: ChartStyles
+    Id: g=e749d2b15ff7e17aec8dbffc0ac83adb
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=fa5e648d307bb9ccf545d1bb93c7fb6e
+      Type: ChartStyle
+  - Name: DataListStyles
+    Id: g=652cf4287244f27274cd9c7a2d3b0e00
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=ca0ac1c596bf5bb0aed1080816d6e2ab
+      Type: DataListStyle
+  - Name: ToolTipStyles
+    Id: g=0e9969928f47996092a58f0b5baa8676
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=1b1ff9111489555424728dd4029edf37
+      Type: ToolTipStyle
+  - Name: ScrollBarStyles
+    Id: g=ac3d595a9b5511be90c77a50c91fdead
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=c2d185bf39229cb5d09f97ffb2595116
+      Type: ScrollBarStyle
+  - Name: AccordionStyles
+    Id: g=9f85a2188da315c103c8a7c5d96b4c0a
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=7c7d71713d87d06ae68591164b00f318
+      Type: AccordionStyle
+  - Name: PieChartStyles
+    Id: g=a1095c88251a78286922ea40b7890687
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=0d421bbd92beda06b20fcc2684f27f74
+      Type: PieChartStyle
+  - Name: HistogramChartStyles
+    Id: g=5ba97548a627bfa736b3a6bd80c24c96
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=101b9d2a4c7092b474e5fa126442b207
+      Type: HistogramChartStyle
+  - Name: LabelStyles
+    Id: g=c34a808debc07fb60a6fed1c1453b80f
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=68c96f850e7dec6eb9dffee569f20c37
+      Type: LabelStyle
+  - Name: RadioButtonStyles
+    Id: g=32bbb9fcca25b149fd6db4010906540e
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=7dc2e686e6e9ad4a9829350461cc8fec
+      Type: RadioButtonStyle
+  - Name: CheckBoxStyles
+    Id: g=b8674d1e08e5d28d59ef25e14a51d47a
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=cc0fb492912a1cf57f6274ab635fea14
+      Type: CheckBoxStyle
+  - Name: RectangleStyles
+    Id: g=072f1d47040967ea8653016d1c025a84
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=283cc838d7022d1de2d50006c77bb7f0
+      Type: RectangleStyle
+      Children:
+      - Name: BorderThickness
+        Id: g=ad039b404d517e515e63488b73595f99
+        Type: BaseDataVariableType
+        DataType: Size
+        Value: 1.0
+  - Name: ScreenStyles
+    Id: g=4f01da8c5c31a49ca1ba056092e23379
+    Type: BaseObjectType
+    Children:
+    - Name: Default
+      Id: g=1d2fbffe79586a709be3bf7a746b0382
+      Type: ScreenStyle
+- Name: NativePresentationEngine
+  Id: g=1074297126e2ffd6854b0fe8c00dd3c2
+  Type: NativePresentationEngine
+  ReferenceType: HasOrderedComponent
+  Children:
+  - Name: VirtualKeyboard
+    Id: g=42deac50b67703ef294d2941dd3bb837
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardEngineTypeEnum
+    Value: 1
+  - Name: StartWindow
+    Id: g=713863465874fc7dc3870f3176f1c2b6
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/MainWindow"
+    Children:
+    - Name: Kind
+      Id: g=78c00d1eea8eff7e5ea9d392182577c1
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Window"
+  - Name: StyleSheet
+    Id: g=e3ff7a67c4a90f7491dd4082ef1b7c10
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/DefaultStyleSheet"
+    Children:
+    - Name: Kind
+      Id: g=a76085a4553dca60144a6715b548b182
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/StyleSheet"
+  - Name: StartingUser
+    Id: g=69d5767c61347df3cf814e37fad396e9
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Users/Anonymous"
+    Children:
+    - Name: Kind
+      Id: g=a82f1c2c8d2a136b721deb5e90726225
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+  - Name: Sessions
+    Id: g=247c1fce82d6a6c1b522ea2985e24be0
+    Type: BaseObjectType
+  - Name: Session
+    Id: g=25e4aab6e72be0b8761c64648b9ebfbf
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/UISession1"
+    Children:
+    - Name: Kind
+      Id: g=a8491b0c6847d29ce163c6d1fa79bb78
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/SessionType/UISession"
+- Name: WebPresentationEngine
+  Id: g=b559e8062b8c4feadbf0495e4b283bfe
+  Type: ns=17;PresentationEngine
+  Children:
+  - Name: Protocol
+    Id: g=1fc5bccdc65ebc1e45c8f0d3a849e349
+    Type: BaseDataVariableType
+    DataType: Protocol
+  - Name: IPAddress
+    Id: g=9aab488b7d3f88ea101fd5cb2c9f4f96
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "0.0.0.0"
+  - Name: Port
+    Id: g=1477a3c12d2547499e802733cb8ed8fa
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 8080
+  - Name: StartWindow
+    Id: g=cf185286b610c9d982779cba46925101
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/MainWindow"
+    Children:
+    - Name: Kind
+      Id: g=859d046601bba2b3fb34f5fdcb71140b
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Window"
+  - Name: StyleSheet
+    Id: g=f9a6eea296a2c4cc1c308f865d519190
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/DefaultStyleSheet"
+    Children:
+    - Name: Kind
+      Id: g=837d70b2b69ccdf2612262fa8d2312cb
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/StyleSheet"
+  - Name: StartingUser
+    Id: g=949668cbfd4a2c3b143eb1ef9214bb83
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Users/Anonymous"
+    Children:
+    - Name: Kind
+      Id: g=f500908555367f2cb09b89ff93ed0199
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+  - Name: Sessions
+    Id: g=971dc9c7113a6b3457d65c5a349781bc
+    Type: BaseObjectType
+    Children:
+    - Name: Session1
+      Id: g=fd9c599b6999cf13c88f037316115e9d
+      Type: UISession
+      Children:
+      - Name: IsInteractive
+        Id: g=8f389d817dc791f18b3e1cd18ff297d9
+        Type: BaseDataVariableType
+        DataType: Boolean
+        AccessLevel: Read
+        Value: true
+      - Name: IsNative
+        Id: g=7ebed59808be872681804eb4d70087a1
+        Type: BaseDataVariableType
+        DataType: Boolean
+        AccessLevel: Read
+      - Name: IsWeb
+        Id: g=b01ecb912ed8dd4864545c82650a9230
+        Type: BaseDataVariableType
+        DataType: Boolean
+        AccessLevel: Read
+      - Name: IpAddress
+        Id: g=2341b1dcfde34efcbff2944b24c6ac34
+        Type: BaseDataVariableType
+        DataType: String
+        AccessLevel: Read
+      - Name: StyleSheet
+        Id: g=499c057298f7488435edd8955a8a8c33
+        Type: NodePointer
+        DataType: NodeId
+        Children:
+        - Name: Kind
+          Id: g=321fe4a37772221d24a86993e156c4c2
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/StyleSheet"
+      - Name: ScaleFactor
+        Id: g=d930c85d213e8fcd35616c06d02da4df
+        Type: BaseDataVariableType
+        DataType: Double
+        Value: 1.0
+      - Name: User
+        Id: g=355476eabc19ffeebf569cd14bd0fbda
+        Type: NodePointer
+        DataType: NodeId
+        AccessLevel: Read
+        Children:
+        - Name: Kind
+          Id: g=57accd1c37b7c8af4c706451b3c3c872
+          Type: PropertyType
+          DataType: NodeId
+          Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+      - Name: ActualLocaleId
+        Id: g=414518c711316626ca448d4bf00dd000
+        Type: BaseVariableType
+        DataType: LocaleId
+        ReferenceType: HasProperty
+      - Name: ActualLanguage
+        Id: g=3821abe14dfaa8c011719bc0e1904f7b
+        Type: BaseVariableType
+        DataType: LocaleId
+        ReferenceType: HasProperty
+      - Name: ActualMeasurementSystem
+        Id: g=5beee0c5ad09863d5c88d62572c159b6
+        Type: BaseVariableType
+        DataType: MeasurementSystem
+        ReferenceType: HasProperty
+      - Name: TimeZoneOffset
+        Id: g=89f41dee31c25a3925bd280c0d3b8b7c
+        Type: BaseVariableType
+        DataType: TimeZoneDataType
+        ReferenceType: HasProperty
+        AccessLevel: Read
+      - Name: Groups
+        Id: g=b75e0136dd4187f3e3b4a0d86236571d
+        Type: BaseObjectType
+      - Name: Roles
+        Id: g=1fc44884ea46b375ef6c2efad4c43f78
+        Type: BaseObjectType
+      - Name: Rights
+        Id: g=3b590926dc94f910e6542fd472cb0d4c
+        Type: BaseObjectType
+      - Class: Reference
+        Target: ns=1;i=146
+        Direction: Forward
+      - Class: Reference
+        Target: ns=1;i=266
+        Direction: Forward
+      - Class: Reference
+        Target: ns=1;i=269
+        Direction: Forward
+      - Class: Reference
+        Target: ns=1;i=303
+        Direction: Forward
+      - Class: Reference
+        Target: ns=1;i=324
+        Direction: Forward
+      - Class: Reference
+        Target: ns=1;i=272
+        Direction: Forward
+      - Name: LoggedIn
+        Id: g=c7c5b23a78d001297c35ee63d52a79d6
+        Type: BaseVariableType
+        DataType: Boolean
+        AccessLevel: Read
+      - Name: BearerAccessToken
+        Id: g=01618dd0969bfe0108e8e31ad5a22c8c
+        Type: BaseVariableType
+        DataType: String
+        ReferenceType: HasProperty
+        AccessLevel: Read
+  - Name: VirtualKeyboard
+    Id: g=31029951e897a310d864f37c196f4cb8
+    Type: BaseDataVariableType
+    DataType: VirtualKeyboardEngineTypeEnum
+  - Name: AllowedLocalSources
+    Id: g=a9fe160c7e1353e4f5837b92e33589e4
+    Type: BaseDataVariableType
+    DataType: String
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: ["*.png","*.jpg","*.jpeg","*.gif","*.bmp","*.svg","*.avi","*.mov","*.mkv","*.mpg","*.mp4","*.wmv","*.pdf","*.ttf","*.otf","*.html","*.css","*.js","*.mjs"]
+  - Name: MaxNumberOfConnections
+    Id: g=25514b7599d51c407d0afe1b81091ae6
+    Type: BaseDataVariableType
+    DataType: UInt32
+    Value: 5
+  - Name: Session
+    Id: g=19bd290e3e4dc8e205dd90a81ec8b56c
+    Type: NodePointer
+    DataType: NodeId
+    Value: "/Objects/Training_FTToptix_05_03_2026/UI/UISession1"
+    Children:
+    - Name: Kind
+      Id: g=a257e48af84c1b0cdafa86b4be489c33
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/SessionType/UISession"
+- Name: MainWindow
+  Id: g=01a7e8933afd7c95fe894b0859308138
+  Supertype: Window
+  Children:
+  - Name: Width
+    Id: g=6bf626d4c0726c5e41167cc7920c3dee
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 1280.0
+  - Name: Height
+    Id: g=079be3b02aaa148c4fa4cd5f026cfd9c
+    Type: BaseDataVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 800.0
+  - Name: Caption
+    Id: g=4973d9af12541c254b3845da40dbe292
+    Type: BaseDataVariableType
+    DataType: String
+    Children:
+    - Name: DynamicLink
+      Id: g=64de536dd00d981debbdd85c2941ccd6
+      Type: DynamicLink
+      DataType: NodePath
+      Value: "/Objects/Training_FTToptix_05_03_2026@BrowseName"
+  - Name: NavigationPanel1
+    Id: g=2350048fd3017f900036373d11251586
+    Type: NavigationPanel
+    Children:
+    - Name: Panels
+      Id: g=523918dd6147c4c92c37f978164823c3
+      Type: BaseObjectType
+      Children:
+      - Name: Panel1
+        Id: g=e8782933980812d367f0753e37324fea
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=b7f1909336f1ac5df40ef014f458e865
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=ea8bc497ba69b216cca8e9a221c218df
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen1"
+          Children:
+          - Name: Kind
+            Id: g=6650a9088a4fcd0828ee4083426baa64
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel2
+        Id: g=ca68ab649f748680ec22c730c73c87dc
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=1c8e644d1c95f4fcb610887bcc5d1cdc
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=b94594641b0c1a57647b35c8cbaffc3a
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen2"
+          Children:
+          - Name: Kind
+            Id: g=b56c2d9410e25e14aeac32c8eb3b5983
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel3
+        Id: g=11ccec31c2165daa2f381089b3bb99cc
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=fb2a9e428f670471dfcfc23b3fd1c258
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=1904955aff6acb926a6f78bed46ec41e
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen3"
+          Children:
+          - Name: Kind
+            Id: g=f0979da193a6afa37f20f23323a3a089
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+        - Name: Enabled
+          Id: g=5e7886128175ea319e12e902e3bfd9f3
+          Type: BaseDataVariableType
+          DataType: Boolean
+          Value: true
+          Children:
+          - Name: DynamicLink
+            Id: g=5753542b1f7aad24243fc5817ab6f10c
+            Type: DynamicLink
+            DataType: NodePath
+            Value: "{Session}/Groups/Administrator"
+      - Name: Panel4
+        Id: g=a3e3e54a9d479af679bc51d2cfabf591
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=04079c78f9f9798b4bc952f9bc76d5d6
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=968757247e071b528fa3a7d5992b890d
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen4"
+          Children:
+          - Name: Kind
+            Id: g=0598ba3e8bd2a5b96c6a5eb010182aee
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel5
+        Id: g=5455c1140acf5991c19eeff94149ed04
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=ad9e60d4d6c2de37eefcf69a50a4dd95
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=fc0e0ac9eaee73d87f193a9be653493f
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen5"
+          Children:
+          - Name: Kind
+            Id: g=a203614149c3a9a57d71237deebbf8bb
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel6
+        Id: g=cd2ce79d8de8d246c0ed41019047a046
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=3241eeb341ad4b4f1dc0cab871e047b2
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=8f82e429cc638efa281596be220af1b2
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen6"
+          Children:
+          - Name: Kind
+            Id: g=d80c74b8b895c664bd061790fa8ed35a
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel7
+        Id: g=f11b8a531add6b4f9612dc2b09003af6
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=9151c9a786e532188f87ca8e4ef16ce7
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=d7f496425727f70881e29508a6844688
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen7"
+          Children:
+          - Name: Kind
+            Id: g=ded42500e05f2e59241771c4f2099da8
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel8
+        Id: g=b35f01e2bc6f649f83e906b8a6a52ee9
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=c55077fe1de65f397363740cfd45594d
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=67df1372b7d3e9082c0803b2c7845cb4
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen8"
+          Children:
+          - Name: Kind
+            Id: g=f6636a8e7edb07f4dcaf2523ae77718d
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel9
+        Id: g=b8af2ad137491f7f3578281eee67b6b8
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=3f32a12c9d82bc46ce42e07a0d7d7763
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=93224d27b0df8821a0c59f91572b0eae
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen9"
+          Children:
+          - Name: Kind
+            Id: g=a2d0953462be75a70fff0c67bd085376
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+      - Name: Panel10
+        Id: g=f5cce83d1df3efd671a88002a4ef11fd
+        Type: NavigationPanelItem
+        Children:
+        - Name: Title
+          Id: g=72ee8aff066bb77dafcc3e6a2add5235
+          Type: BaseDataVariableType
+          DataType: LocalizedText
+        - Name: Panel
+          Id: g=e2a98c155237f4a660fbff7057a72d70
+          Type: NodePointer
+          DataType: NodeId
+          Value: "/Objects/Training_FTToptix_05_03_2026/UI/Screens/Screen10"
+          Children:
+          - Name: Kind
+            Id: g=2ae96b4ea6c7919378b8c7a02cb38478
+            Type: PropertyType
+            DataType: NodeId
+            Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item/Container"
+    - Name: CurrentPanel
+      Id: g=9641e681950e89842ac37ab481ac0ff7
+      Type: NodePointer
+      DataType: NodeId
+      AccessLevel: Read
+      Children:
+      - Name: Kind
+        Id: g=c4304a8383071f4f11ba80b319863421
+        Type: PropertyType
+        DataType: NodeId
+        Value: "/Types/ObjectTypes/BaseObjectType/BaseUIObject/Item"
+    - Name: CurrentTabIndex
+      Id: g=df8f2b7034c1643ca2baa8173bc778bb
+      Type: BaseDataVariableType
+      DataType: Int32
+    - Class: Reference
+      Target: ns=3;i=1181
+      Direction: Forward
+    - Class: Reference
+      Target: ns=3;i=1183
+      Direction: Forward
+    - Name: Width
+      Id: g=6bc215102b49d5e806b3a69c9701f0a9
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: Height
+      Id: g=deac014fb211e8e9c8d967b864edbdf1
+      Type: BaseVariableType
+      DataType: Size
+      ModellingRule: Optional
+      Value: 300.0
+    - Name: HorizontalAlignment
+      Id: g=c06970f9b623c24ff9670b1f252c50e5
+      Type: BaseVariableType
+      DataType: HorizontalAlignment
+      ModellingRule: Optional
+      Value: 3
+    - Name: VerticalAlignment
+      Id: g=05a2b01355b5652609b9297b8442d486
+      Type: BaseVariableType
+      DataType: VerticalAlignment
+      ModellingRule: Optional
+      Value: 3
+- File: Screens/Screens.yaml
+- File: Keyboards/Keyboards.yaml
+- Name: UISession1
+  Id: g=86d475d1607136e0d543be925979ae6f
+  Supertype: UISession
+  Children:
+  - Name: IsInteractive
+    Id: g=7b1feb2a179ff332f7ae61b57468bc36
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+    Value: true
+  - Name: IsNative
+    Id: g=b33969a45b75098ee8401561eef893dc
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: IsWeb
+    Id: g=bab70d93f5f92450a30cb13926f5d894
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: IpAddress
+    Id: g=3f6a6d021315e2b12dda7a191f8f11d3
+    Type: BaseDataVariableType
+    DataType: String
+    AccessLevel: Read
+  - Name: StyleSheet
+    Id: g=e4a6564e7e075539861351e3f2715051
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=ae14f9ae1a1f1f53f65294c2edd0e155
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/StyleSheet"
+  - Name: ScaleFactor
+    Id: g=56209aa9741405bd0013d115db263ebc
+    Type: BaseDataVariableType
+    DataType: Double
+    Value: 1.0
+  - Name: User
+    Id: g=128748910a9c1c96865e5da16ac2fcac
+    Type: NodePointer
+    DataType: NodeId
+    AccessLevel: Read
+    Children:
+    - Name: Kind
+      Id: g=fde8781f73b92e342baf9ec816bc44c8
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/ObjectTypes/BaseObjectType/UserType"
+  - Name: ActualLocaleId
+    Id: g=eb0a927aca1614b66214122795adcead
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+  - Name: ActualLanguage
+    Id: g=57c46c2c13d7cb05afe5cb590829eba0
+    Type: BaseVariableType
+    DataType: LocaleId
+    ReferenceType: HasProperty
+  - Name: ActualMeasurementSystem
+    Id: g=4c1e7db1f5c4972d52a4ed510c49d9fd
+    Type: BaseVariableType
+    DataType: MeasurementSystem
+    ReferenceType: HasProperty
+  - Name: TimeZoneOffset
+    Id: g=f1221bb8709807ca493f14a7a0944ebd
+    Type: BaseVariableType
+    DataType: TimeZoneDataType
+    ReferenceType: HasProperty
+    AccessLevel: Read
+  - Name: Groups
+    Id: g=977ad0e9516dd0e3926e68b6611e4277
+    Type: BaseObjectType
+  - Name: Roles
+    Id: g=462c128976910cd5221895cc23efb0e8
+    Type: BaseObjectType
+  - Name: Rights
+    Id: g=c7d821e9951ae372fc0d02a0af9233bd
+    Type: BaseObjectType
+  - Class: Reference
+    Target: ns=1;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=1;i=266
+    Direction: Forward
+  - Class: Reference
+    Target: ns=1;i=269
+    Direction: Forward
+  - Class: Reference
+    Target: ns=1;i=303
+    Direction: Forward
+  - Class: Reference
+    Target: ns=1;i=324
+    Direction: Forward
+  - Class: Reference
+    Target: ns=1;i=272
+    Direction: Forward
+  - Name: LoggedIn
+    Id: g=0d148b1e8ed41b4afaa72deb2a1426c5
+    Type: BaseVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: BearerAccessToken
+    Id: g=80854d475d82fbf3622ebc813238c42e
+    Type: BaseVariableType
+    DataType: String
+    ReferenceType: HasProperty
+    AccessLevel: Read
+  - Name: QueryGrigliaSessione
+    Id: g=6cdd6afcb14ba83b3e4f587f8937fa2b
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "SELECT * FROM DataLogger1"
+- File: LoginForm/LoginForm.yaml
+- File: UserEditor/UserEditor.yaml
+- File: Widgets/Widgets.yaml

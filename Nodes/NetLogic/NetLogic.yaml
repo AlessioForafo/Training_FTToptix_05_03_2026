@@ -1,0 +1,93 @@
+Name: NetLogic
+Id: g=a1ca285e21bf1cba1992163e7f64d5bb
+Type: NetLogicCategoryFolder
+Children:
+- Name: VariablesSimulator
+  Id: g=1294cdbddca94b2f92c0e5cb10c36713
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: Sine
+    Id: g=24bcb153f3e313f1a80d4da6f6f216b6
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Cosine
+    Id: g=e43675f2646651c2f47ecace6f3a86c2
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Ramp
+    Id: g=fb3b8cf7388bdeb14162acdcaded271f
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: RunSimulation
+    Id: g=f18d691459d84db1c78dc0fd4c00811a
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: ns=4;LibraryReference
+    Id: g=0998711f3a95f7bb94afae51a6960425
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 4
+      },
+      "Body": {
+       "libraryGuid": "f0701375ee41467993d632db6a8fdaa5",
+       "objectGuid": "433da0e8a0cf026566eefa86cef75613",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
+- Name: DesignTimeNetLogic1
+  Id: g=03e497e86b3c4721e35a5e9a13ecd6c5
+  Type: NetLogic
+  Children:
+  - Name: BehaviourStartPriority
+    Id: g=bf86dc69656ee3b095b263f4b8408e07
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Class: Method
+    Name: Test
+    Id: g=5715b6d9efb4d5d8bdfed3b4cd362164
+  - Class: Method
+    Name: Test2
+    Id: g=3f81d009fffbb8dde99ff5c6745cdc09
+  - Name: Testo
+    Id: g=09dbbbaf8a5e92957c2eef42f34a8ce0
+    Type: BaseDataVariableType
+    DataType: String
+    Value: "Il pomeriggio è dura!"
+  - Name: Orologio
+    Id: g=663a9034da47ac59050fd9f7f601aa21
+    Type: BaseDataVariableType
+    DataType: DateTime
+    Value: "2026-03-05T15:01:15.3582505"
+  - Class: Method
+    Name: CancellaAllarmi
+    Id: g=f40917f915e3801b25c37b7c59e93de6
+- Name: RuntimeNetLogic1
+  Id: g=dc804e78ec4b4f0806c7d77172d5bbbd
+  Type: NetLogic
+  Children:
+  - Class: Method
+    Name: scriviLog
+    Id: g=8cfae1f611715b3dfc0b16184a21adb1
+  - Class: Method
+    Name: scriviLogDinamico
+    Id: g=6e7201ecd888f303b6053ec4a9e1644a
+    Children:
+    - Name: ns=0;InputArguments
+      Id: g=95c1fedaae379a521ddec24a6ab8fab9
+      Type: BaseVariableType
+      DataType: Argument
+      ReferenceType: HasProperty
+      ValueRank: OneDimension
+      ArrayDimensions: [0]
+      Value: [{"TypeId":{"Id":296},"Body":{"Name":"testo","DataType":{"Id":12},"ValueRank":-1,"ArrayDimensions":[],"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]
+  - Class: Method
+    Name: ChangeColorRectangle
+    Id: g=85542b7e4a937f634fb1f8f9bb33aa07

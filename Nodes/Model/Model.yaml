@@ -1,0 +1,18 @@
+Name: Model
+Id: g=e9bb31371f68676c99f9c835d5eac802
+Type: ModelCategoryFolder
+Children:
+- File: DataLoggerVariables/DataLoggerVariables.yaml
+- File: RecipesVariables/RecipesVariables.yaml
+- Name: Temperature
+  Id: g=c8878959e001dd5d3e4643eb54031eeb
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: Pressure
+  Id: g=b3b91879d7e2c9329461ec4f02daade5
+  Type: BaseDataVariableType
+  DataType: Float
+- Name: AllarmeVariable
+  Id: g=fdd103152f231733250360deab9f2df3
+  Type: BaseDataVariableType
+  DataType: Boolean
